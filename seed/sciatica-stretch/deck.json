@@ -1,0 +1,152 @@
+{
+  "id": "sciatica-stretch",
+  "title": "Quick Sciatica Stretch",
+  "description": "A gentle ~7-minute routine of common stretches for sciatic and low-back pain: knee-to-chest, piriformis, cat-cow, child’s pose, press-ups, hamstrings and a nerve glide. Mild stretch only, never sharp pain.",
+  "cover": "figure-four.svg",
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "fade",
+    "rounds": 1,
+    "restSeconds": 5,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 5,
+    "defaultDuration": 30,
+    "beeps": true,
+    "speak": true,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "intro",
+      "duration": null,
+      "notes": "",
+      "layout": "title",
+      "title": "Quick Sciatica Stretch",
+      "subtitle": "Move slowly and breathe. A gentle pull is fine; sharp, shooting or spreading pain is not. Stop that stretch if it happens. New numbness, weakness, or bladder/bowel changes mean see a doctor, not stretch."
+    },
+    {
+      "id": "knee-to-chest",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Knee to Chest",
+      "image": "knee-to-chest.svg",
+      "cues": [
+        "Lie on your back, knees bent",
+        "Pull one knee gently toward your chest",
+        "Keep the low back relaxed on the floor",
+        "Slow breaths"
+      ],
+      "sides": true,
+      "reps": ""
+    },
+    {
+      "id": "figure-four",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Figure-Four (Piriformis)",
+      "image": "figure-four.svg",
+      "cues": [
+        "Cross one ankle over the opposite knee",
+        "Pull the bottom thigh toward you",
+        "Feel it deep in the buttock",
+        "Head and shoulders stay down"
+      ],
+      "sides": true,
+      "reps": ""
+    },
+    {
+      "id": "cat-cow",
+      "duration": 45,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Cat–Cow",
+      "image": "cat-cow.svg",
+      "cues": [
+        "Hands under shoulders, knees under hips",
+        "Exhale: round your back up",
+        "Inhale: let the belly drop, look forward",
+        "Small, slow, pain-free range"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "childs-pose",
+      "duration": 45,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Child's Pose",
+      "image": "childs-pose.svg",
+      "cues": [
+        "Sit back toward your heels",
+        "Reach your arms long in front",
+        "Let your forehead rest down",
+        "Widen the knees if the hips are tight"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "prone-press-up",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Prone Press-Up",
+      "image": "prone-press-up.svg",
+      "cues": [
+        "Lie face down, hands under shoulders",
+        "Press the chest up, hips stay down",
+        "Pause, then lower slowly",
+        "Skip it if leg symptoms spread further down"
+      ],
+      "sides": false,
+      "reps": "8–10 slow reps"
+    },
+    {
+      "id": "hamstring-stretch",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Hamstring Stretch",
+      "image": "hamstring-stretch.svg",
+      "cues": [
+        "Heel on a low chair or step, leg straight",
+        "Hinge forward from the hips, back flat",
+        "Stop at a gentle pull behind the thigh"
+      ],
+      "sides": true,
+      "reps": ""
+    },
+    {
+      "id": "nerve-glide",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Sciatic Nerve Glide",
+      "image": "nerve-glide.svg",
+      "cues": [
+        "Sit tall at the edge of a chair",
+        "Straighten the knee, toes up, look up",
+        "Bend the knee and look down",
+        "Smooth and gentle: a glide, not a stretch"
+      ],
+      "sides": true,
+      "reps": "10 glides"
+    },
+    {
+      "id": "done",
+      "duration": null,
+      "notes": "",
+      "layout": "title",
+      "title": "All done",
+      "subtitle": "Walk around for a minute before you sit back down."
+    }
+  ]
+}

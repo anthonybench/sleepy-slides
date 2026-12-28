@@ -1,0 +1,10 @@
+services:
+  sleepy-slides:
+    build: .
+    ports: ["7171:7171"]
+    volumes:
+      # Decks stay plain host files, so existing backups cover them.
+      - ${SLEEPY_SLIDES_DATA:-./data}:/data
+    environment:
+      DATA_DIR: /data
+    restart: unless-stopped

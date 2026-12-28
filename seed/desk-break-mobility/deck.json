@@ -1,0 +1,115 @@
+{
+  "id": "desk-break-mobility",
+  "title": "Desk Break Mobility",
+  "description": "Five minutes to undo a long sit: neck, sides, chest, low back, quads and calves. Needs a bit of wall.",
+  "cover": "side-reach.svg",
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 5,
+    "roundRestSeconds": 0,
+    "switchSeconds": 3,
+    "leadInSeconds": 5,
+    "defaultDuration": 30,
+    "beeps": true,
+    "speak": true,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "neck-stretch",
+      "duration": 20,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Neck Side Stretch",
+      "image": "neck-stretch.svg",
+      "cues": [
+        "Tilt your ear toward your shoulder",
+        "Rest the hand on your head, no pulling",
+        "Opposite shoulder stays down"
+      ],
+      "sides": true,
+      "reps": ""
+    },
+    {
+      "id": "side-reach",
+      "duration": 20,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Overhead Side Reach",
+      "image": "side-reach.svg",
+      "cues": [
+        "Arms up, lean to one side",
+        "Reach long through the fingertips",
+        "Don't twist; stay in one plane"
+      ],
+      "sides": true,
+      "reps": ""
+    },
+    {
+      "id": "chest-opener",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Chest Opener",
+      "image": "chest-opener.svg",
+      "cues": [
+        "Clasp your hands behind your back",
+        "Squeeze the shoulder blades together",
+        "Lift the chest, chin level"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "back-extension",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Standing Back Extension",
+      "image": "back-extension.svg",
+      "cues": [
+        "Hands on your low back",
+        "Lean back gently, hips forward",
+        "Return to tall standing"
+      ],
+      "sides": false,
+      "reps": "5 slow reps"
+    },
+    {
+      "id": "quad-stretch",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Standing Quad Stretch",
+      "image": "quad-stretch.svg",
+      "cues": [
+        "Hold your ankle behind you",
+        "Knees together, hips forward",
+        "Touch a wall or chair for balance"
+      ],
+      "sides": true,
+      "reps": ""
+    },
+    {
+      "id": "calf-stretch",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Calf Stretch at the Wall",
+      "image": "calf-stretch.svg",
+      "cues": [
+        "Hands on the wall, one foot back",
+        "Back heel down, back leg straight",
+        "Lean in until you feel the calf"
+      ],
+      "sides": true,
+      "reps": ""
+    }
+  ]
+}

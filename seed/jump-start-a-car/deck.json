@@ -1,0 +1,93 @@
+{
+  "id": "jump-start-a-car",
+  "title": "Jump-Start a Car",
+  "description": "A procedure deck: every card waits for you. Add photos of your own car with image cards in the editor.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "duration": null,
+      "notes": "",
+      "layout": "title",
+      "title": "Jump-Start a Car",
+      "subtitle": "Both cars off, parking brakes on, keys out."
+    },
+    {
+      "id": "red-dead",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "1 · Red to dead",
+      "body": "Clamp RED (+) to the dead battery’s positive terminal.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "red-good",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "2 · Red to good",
+      "body": "Clamp the other RED (+) to the good battery’s positive terminal.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "black-good",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "3 · Black to good",
+      "body": "Clamp BLACK (−) to the good battery’s negative terminal.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "black-ground",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "4 · Black to ground",
+      "body": "Clamp the last BLACK (−) to bare metal on the dead car’s engine block, away from the battery. Not to the dead battery itself.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "start-cars",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "5 · Start",
+      "body": "Start the good car, wait 2–3 minutes, then start the dead car.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "remove",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "6 · Remove in reverse",
+      "body": "Black from ground → black from good → red from good → red from dead.\n\nDrive at least 20 minutes to recharge.",
+      "size": "lg",
+      "align": "start"
+    }
+  ]
+}

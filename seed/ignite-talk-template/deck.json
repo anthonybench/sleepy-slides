@@ -1,0 +1,225 @@
+{
+  "id": "ignite-talk-template",
+  "title": "Ignite Talk Template",
+  "description": "The Ignite format: 20 cards, 15 seconds each, auto-advancing: 5 minutes, no going back. Duplicate it and replace each prompt with your words.",
+  "cover": null,
+  "category": "speech",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 5,
+    "defaultDuration": 15,
+    "beeps": false,
+    "speak": false,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "s1",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "1 · Hook",
+      "body": "Open with a surprising fact, a question, or a tiny story. No “Hi, my name is”.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s2",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "2 · The problem",
+      "body": "What’s broken, annoying, or unknown? Make the audience feel it.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s3",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "3 · Why you",
+      "body": "One line on why you, of all people, are telling this.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s4",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "4 · Stakes",
+      "body": "What happens if nobody fixes this?",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s5",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "5 · Turn",
+      "body": "The moment things changed: the discovery, the attempt, the accident.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s6",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "6 · Point 1",
+      "body": "Your first big idea, said in one breath.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s7",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "7 · Example",
+      "body": "A concrete example of point 1. Numbers or a picture beat adjectives.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s8",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "8 · Point 2",
+      "body": "Second big idea.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s9",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "9 · Example",
+      "body": "Example of point 2.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s10",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "10 · Point 3",
+      "body": "Third big idea.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s11",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "11 · Example",
+      "body": "Example of point 3.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s12",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "12 · Surprise",
+      "body": "Something that went wrong, or a counterintuitive result.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s13",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "13 · What it means",
+      "body": "Zoom out: why does this matter beyond you?",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s14",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "14 · Objection",
+      "body": "The obvious “yeah, but…” and your answer.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s15",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "15 · Proof",
+      "body": "Your best single piece of evidence.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s16",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "16 · Vision",
+      "body": "What the world looks like if this catches on.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s17",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "17 · Call to action",
+      "body": "One specific thing the audience can do this week.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s18",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "18 · Callback",
+      "body": "Return to the hook from slide 1.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s19",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "19 · One line",
+      "body": "The single sentence you want them to repeat later.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "s20",
+      "duration": 15,
+      "notes": "",
+      "layout": "text",
+      "title": "20 · Close",
+      "body": "Thank them. Stop talking. Smile.",
+      "size": "lg",
+      "align": "start"
+    }
+  ]
+}

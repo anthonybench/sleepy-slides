@@ -1,0 +1,121 @@
+{
+  "id": "homelab-lightning-talk",
+  "title": "My Homelab in 5 Minutes",
+  "description": "A lightning talk on timed autoplay: each card gives you ~30 s, so the deck paces you. Notes show your cues.",
+  "cover": null,
+  "category": "speech",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": 30,
+    "beeps": false,
+    "speak": false,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "title",
+      "duration": 20,
+      "notes": "",
+      "layout": "title",
+      "title": "My Homelab in 5 Minutes",
+      "subtitle": "One OptiPlex, a stack of containers, zero open ports"
+    },
+    {
+      "id": "why",
+      "duration": 30,
+      "notes": "Ask: who here pays for 5+ subscriptions?",
+      "layout": "text",
+      "title": "Why",
+      "body": "I wanted my own services at home (docs, media, DNS) without renting them from anyone.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "box",
+      "duration": 30,
+      "notes": "Hold up a photo, or just gesture at \"a shoebox\".",
+      "layout": "text",
+      "title": "The box",
+      "body": "A Dell OptiPlex 7080 on a gigabit cable to the router.\n\nQuiet, cheap, sips power.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "names",
+      "duration": 30,
+      "notes": "",
+      "layout": "text",
+      "title": "Names, not IP addresses",
+      "body": "AdGuard Home answers every *.home name.\n\nlibrary.home, plex.home, kuma.home: all the same machine.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "door",
+      "duration": 30,
+      "notes": "Mention: adding a service = one Caddy line + one DNS name.",
+      "layout": "text",
+      "title": "One front door",
+      "body": "Caddy sits in front and routes each name to the right container.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "away",
+      "duration": 30,
+      "notes": "This is the security punchline. Slow down.",
+      "layout": "text",
+      "title": "Away from home",
+      "body": "No ports open to the internet.\n\nTailscale puts my phone on the home network from anywhere.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "runs",
+      "duration": 30,
+      "notes": "Pause for the meta laugh.",
+      "layout": "text",
+      "title": "What runs on it",
+      "body": "Plex · my notes library · Uptime Kuma watching everything · NocoDB · and the slides you’re looking at.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "learned",
+      "duration": 30,
+      "notes": "",
+      "layout": "text",
+      "title": "What I learned",
+      "body": "Write it down. Every fix goes into the docs library, so future me never starts from zero.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "try",
+      "duration": 30,
+      "notes": "",
+      "layout": "text",
+      "title": "Try it",
+      "body": "Any old office PC is a homelab.\n\nStart with one service you’ll actually use.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "thanks",
+      "duration": null,
+      "notes": "",
+      "layout": "title",
+      "title": "Thanks!",
+      "subtitle": "Questions?"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "pour-over-coffee",
+  "title": "Pour-Over Coffee",
+  "description": "A timed 1:16 pour-over: 20 g coffee, 320 g water. Bloom, three pours, drawdown, about 3½ minutes.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "fade",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": 30,
+    "beeps": true,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "setup",
+      "duration": null,
+      "notes": "",
+      "layout": "title",
+      "title": "Pour-Over",
+      "subtitle": "20 g coffee, ground medium-fine · 320 g water just off the boil (~95 °C) · press next to start the clock"
+    },
+    {
+      "id": "rinse",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "Rinse & load",
+      "body": "Rinse the paper filter with hot water and dump it.\n\nAdd the grounds, shake the bed level, tare the scale.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "bloom",
+      "duration": 45,
+      "notes": "",
+      "layout": "text",
+      "title": "Bloom",
+      "body": "Pour 50 g, enough to wet every ground. Give it a gentle swirl.\n\nLet it degas.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "pour-1",
+      "duration": 30,
+      "notes": "",
+      "layout": "text",
+      "title": "First pour → 150 g",
+      "body": "Slow spirals from the center out. Avoid the filter walls.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "pour-2",
+      "duration": 30,
+      "notes": "",
+      "layout": "text",
+      "title": "Second pour → 250 g",
+      "body": "Same slow spirals. Keep the water level steady.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "pour-3",
+      "duration": 30,
+      "notes": "",
+      "layout": "text",
+      "title": "Final pour → 320 g",
+      "body": "Finish the water, then one gentle swirl to flatten the bed.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "drawdown",
+      "duration": 60,
+      "notes": "",
+      "layout": "text",
+      "title": "Drawdown",
+      "body": "Let it drain. Done around 3:30. Much longer means grind coarser next time; much faster, finer.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "enjoy",
+      "duration": null,
+      "notes": "",
+      "layout": "title",
+      "title": "Enjoy ☕",
+      "subtitle": ""
+    }
+  ]
+}

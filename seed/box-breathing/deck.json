@@ -1,0 +1,57 @@
+{
+  "id": "box-breathing",
+  "title": "Box Breathing",
+  "description": "Four counts in, hold, out, hold. Loops until you stop it. Good for winding down or settling nerves before a speech.",
+  "cover": null,
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": true,
+    "transition": "fade",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 5,
+    "defaultDuration": 4,
+    "beeps": false,
+    "speak": true,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "in",
+      "duration": 4,
+      "notes": "",
+      "layout": "title",
+      "title": "Breathe in",
+      "subtitle": "through your nose"
+    },
+    {
+      "id": "hold-1",
+      "duration": 4,
+      "notes": "",
+      "layout": "title",
+      "title": "Hold",
+      "subtitle": ""
+    },
+    {
+      "id": "out",
+      "duration": 4,
+      "notes": "",
+      "layout": "title",
+      "title": "Breathe out",
+      "subtitle": "slowly, through your mouth"
+    },
+    {
+      "id": "hold-2",
+      "duration": 4,
+      "notes": "",
+      "layout": "title",
+      "title": "Hold",
+      "subtitle": ""
+    }
+  ]
+}

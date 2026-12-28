@@ -1,0 +1,206 @@
+{
+  "id": "seven-minute-workout",
+  "title": "7-Minute Workout",
+  "description": "The classic high-intensity circuit (Klika & Jordan, ACSM 2013): 12 moves × 30 s with 10 s transitions. Push to about 8/10 effort. The authors suggest 2–3 rounds; set Rounds in the editor.",
+  "cover": "jumping-jacks.svg",
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 10,
+    "roundRestSeconds": 60,
+    "switchSeconds": 5,
+    "leadInSeconds": 10,
+    "defaultDuration": 30,
+    "beeps": true,
+    "speak": true,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "jumping-jacks",
+      "duration": 30,
+      "notes": "Total body",
+      "layout": "exercise",
+      "title": "Jumping Jacks",
+      "image": "jumping-jacks.svg",
+      "cues": [
+        "Jump feet wide, arms overhead",
+        "Land softly on the balls of your feet",
+        "Keep a steady, quick rhythm"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "wall-sit",
+      "duration": 30,
+      "notes": "Lower body",
+      "layout": "exercise",
+      "title": "Wall Sit",
+      "image": "wall-sit.svg",
+      "cues": [
+        "Back flat against the wall",
+        "Thighs parallel to the floor",
+        "Knees over ankles, not past toes"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "push-up",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Push-Up",
+      "image": "push-up.svg",
+      "cues": [
+        "Hands under shoulders",
+        "Body in one straight line",
+        "Chest to just above the floor",
+        "Drop to knees if form breaks"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "abdominal-crunch",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Abdominal Crunch",
+      "image": "abdominal-crunch.svg",
+      "cues": [
+        "Knees bent, feet flat",
+        "Lift shoulder blades off the floor",
+        "Don't pull on your neck"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "step-up",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Step-Up onto Chair",
+      "image": "step-up.svg",
+      "cues": [
+        "Use a sturdy chair against a wall",
+        "Drive up through the heel",
+        "Alternate the leading leg"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "squat",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Squat",
+      "image": "squat.svg",
+      "cues": [
+        "Feet shoulder-width apart",
+        "Sit back, chest up",
+        "Thighs to parallel, knees track over toes"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "triceps-dip",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Triceps Dip on Chair",
+      "image": "triceps-dip.svg",
+      "cues": [
+        "Hands on the seat edge, fingers forward",
+        "Bend elbows straight back to ~90°",
+        "Keep hips close to the chair"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "plank",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Plank",
+      "image": "plank.svg",
+      "cues": [
+        "Elbows under shoulders",
+        "Squeeze glutes and brace your core",
+        "Don't let the hips sag or pike"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "high-knees",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "High Knees / Running in Place",
+      "image": "high-knees.svg",
+      "cues": [
+        "Drive knees up to hip height",
+        "Pump the arms",
+        "Stay light and fast"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "lunge",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Lunge",
+      "image": "lunge.svg",
+      "cues": [
+        "Step forward, drop the back knee",
+        "Front knee over the ankle",
+        "Alternate legs"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "push-up-rotation",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Push-Up and Rotation",
+      "image": "push-up-rotation.svg",
+      "cues": [
+        "One push-up, then rotate to a side plank",
+        "Reach the top arm to the ceiling",
+        "Alternate sides each rep"
+      ],
+      "sides": false,
+      "reps": ""
+    },
+    {
+      "id": "side-plank",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Side Plank",
+      "image": "side-plank.svg",
+      "cues": [
+        "Elbow under shoulder, body straight",
+        "Lift the hips off the floor",
+        "Switch sides halfway"
+      ],
+      "sides": false,
+      "reps": ""
+    }
+  ]
+}

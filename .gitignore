@@ -1,0 +1,4 @@
+_ephemeral/
+node_modules/
+dist/
+data/

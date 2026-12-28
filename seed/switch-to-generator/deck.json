@@ -1,0 +1,110 @@
+{
+  "id": "switch-to-generator",
+  "title": "Switch to the Generator",
+  "description": "Grid down → house on the Predator 13000 through the panel interlock. About 10 minutes. Main OFF before generator ON, always.",
+  "cover": "panel-gen-on.svg",
+  "category": "how-to",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": true,
+    "speak": false,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "start",
+      "duration": null,
+      "notes": "",
+      "layout": "title",
+      "title": "Switch to the Generator",
+      "subtitle": "Never have the main and the generator breaker ON at once: it back-feeds the grid lines, which can kill a line worker, and wrecks the generator when the grid returns."
+    },
+    {
+      "id": "place",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "1 · Place it outside",
+      "body": "At least 20 ft from doors, windows and vents, exhaust pointing away from the house.\n\nNever in the garage or under a covered porch: the exhaust is carbon monoxide.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "plug",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "2 · Plug it in",
+      "body": "Cord into the generator’s big 120/240 V 42 A outlet (the straight 4-prong one, far left).\n\nOther end into the Reliance inlet on the house wall: push in, twist to lock.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "warm",
+      "duration": 90,
+      "notes": "The timer chimes at 0:00; tap next when ready.",
+      "layout": "text",
+      "title": "3 · Start it and let it warm up",
+      "body": "Start the generator and let it run before it takes any load.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "main-off",
+      "duration": null,
+      "notes": "",
+      "layout": "image",
+      "title": "4 · Main breaker OFF",
+      "image": "panel-main-off.svg",
+      "caption": "Bottom-most breaker → OFF. (It’s normally ON.)"
+    },
+    {
+      "id": "shed",
+      "duration": null,
+      "notes": "",
+      "layout": "image",
+      "title": "5 · Shed load",
+      "image": "panel-shed.svg",
+      "caption": "Water heater’s 3 breakers OFF (slots 10+12, 14+16, 18+20), then anything else you don’t want on the generator."
+    },
+    {
+      "id": "gen-on",
+      "duration": null,
+      "notes": "",
+      "layout": "image",
+      "title": "6 · Generator breaker ON",
+      "image": "panel-gen-on.svg",
+      "caption": "Second from the bottom (2 + 4) → ON."
+    },
+    {
+      "id": "loads",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "7 · Loads on one at a time",
+      "body": "Biggest first, so the generator doesn’t stall.\n\nCheck: lights come on in the rooms you left on, and the generator sounds steady, not bogged down.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "while",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "While it runs",
+      "body": "• No well pump: only the ~30 gal left in the pressure tank. Fill containers now.\n• Water heater stays OFF the whole time.\n• Refuel only when it’s off and cool.\n• CO alarm on, on battery.\n• Check the oil every 8 hours of running.",
+      "size": "lg",
+      "align": "start"
+    }
+  ]
+}

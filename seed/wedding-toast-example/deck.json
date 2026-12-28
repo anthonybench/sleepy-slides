@@ -1,0 +1,81 @@
+{
+  "id": "wedding-toast-example",
+  "title": "Wedding Toast (example)",
+  "description": "A teleprompter-style deck: big text cards you advance yourself. Duplicate it and write your own.",
+  "cover": null,
+  "category": "speech",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "open",
+      "duration": null,
+      "notes": "",
+      "layout": "title",
+      "title": "To Sam & Alex",
+      "subtitle": "Tap → or press Space to advance"
+    },
+    {
+      "id": "hello",
+      "duration": null,
+      "notes": "Pause for the room to settle.",
+      "layout": "text",
+      "title": "",
+      "body": "Good evening, everyone.\n\nFor those who don't know me, I'm Jordan, and I've had the privilege of being Sam's friend for almost twenty years.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "story",
+      "duration": null,
+      "notes": "Wait for the laugh.",
+      "layout": "text",
+      "title": "",
+      "body": "The first time Sam mentioned Alex, we were halfway up a mountain, completely lost, and Sam said — and I quote — \"Alex would have brought a map.\"\n\nThat was the moment I knew.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "meaning",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "",
+      "body": "Alex, you bring the map. Sam, you bring the adventure.\n\nTogether you make a pretty great expedition.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "raise",
+      "duration": null,
+      "notes": "Glass up on \"raise\".",
+      "layout": "text",
+      "title": "",
+      "body": "So please, raise your glasses.\n\nTo Sam and Alex — may you always find your way, and each other.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "cheers",
+      "duration": null,
+      "notes": "",
+      "layout": "title",
+      "title": "Cheers! 🥂",
+      "subtitle": ""
+    }
+  ]
+}
