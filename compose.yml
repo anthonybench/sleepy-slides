@@ -1,10 +1,18 @@
+# docker compose up -d        # then open http://localhost:7171
+#
+# Decks are stored as plain folders in ./data (or $SLEEPY_SLIDES_DATA), so existing backups
+# cover them. The container runs as uid 1000; the folder must be writable by it.
+
 services:
   sleepy-slides:
-    build: .
-    ports: ["7171:7171"]
+    image: sleepyboy/sleepy-slides:latest
+    build: . # used only when the image can't be pulled
+    container_name: sleepy-slides
+    ports:
+      - "7171:7171"
     volumes:
-      # Decks stay plain host files, so existing backups cover them.
       - ${SLEEPY_SLIDES_DATA:-./data}:/data
     environment:
-      DATA_DIR: /data
+      # Add the example decks on first run (each once; deleted ones stay deleted).
+      SEED: "true"
     restart: unless-stopped

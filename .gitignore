@@ -1,4 +1,10 @@
 _ephemeral/
 node_modules/
 dist/
+.vitest/
 data/
+
+# README copy rendered for Docker Hub by CI
+README.dockerhub.md
+
+.DS_Store
