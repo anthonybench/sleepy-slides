@@ -1,0 +1,112 @@
+{
+  "id": "knots-double-fishermans-knot",
+  "title": "Knots: Double Fisherman's Knot",
+  "description": "Use it to join two ropes permanently. Type: bend. A very secure way to join two ropes, or the two ends of one rope into a sling. Practically permanent once loaded.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Double Fisherman's Knot",
+      "subtitle": "Type: bend. A very secure way to join two ropes, or the two ends of one rope into a sling. Practically permanent once loaded.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-11-double-fishermans",
+      "layout": "image",
+      "title": "",
+      "image": "11_double_fishermans.jpg",
+      "caption": "A double fisherman's knot joining two ropes: two double overhand knots, each tied around the other rope, nested together\n\nImage: Malta, CC BY-SA 2.5, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:N%C5%93ud_de_p%C3%AAcheur_double_serr%C3%A9.jpg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Lay the two ends side by side, pointing in opposite directions, with plenty of overlap.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Take end A and wrap it twice around both ropes, working toward its own end. The wraps should cross over themselves in an \"X\".",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Tuck end A back through the inside of both wraps, and pull snug.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Repeat with end B in the other direction, so you get a mirror-image knot.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Pull the two standing parts apart. The two knots slide together and nest.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "check",
+      "layout": "text",
+      "title": "Check",
+      "body": "One side shows two parallel diagonal lines (an \"X\" on the other side). Leave tails of at least 10 rope thicknesses.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "use",
+      "layout": "text",
+      "title": "Use",
+      "body": "Joining two ropes, or making a prusik loop.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

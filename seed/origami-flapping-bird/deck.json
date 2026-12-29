@@ -1,0 +1,83 @@
+{
+  "id": "origami-flapping-bird",
+  "title": "Origami: Flapping Bird",
+  "description": "Intermediate · starts from bird base. Level: intermediate. Paper: one square, 15 cm or larger. A crane that moves.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Flapping Bird",
+      "subtitle": "Level: intermediate. Paper: one square, 15 cm or larger. A crane that moves.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Make a bird base (see the Origami: Folding Basics deck). The two split \"legs\" point down.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2-neck-and-tail",
+      "layout": "text",
+      "title": "Step 2 · Neck and tail",
+      "body": "Without narrowing the legs, inside reverse fold each one up between the layers, so it points up and out at an angle beside the body.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3-head",
+      "layout": "text",
+      "title": "Step 3 · Head",
+      "body": "Inside reverse fold the tip of one of them down to make the head.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4-wings",
+      "layout": "text",
+      "title": "Step 4 · Wings",
+      "body": "Fold the wings down, one on each side, and curve them a little.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Hold the bottom of the neck in one hand and pull the tail gently with the other. The wings flap.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

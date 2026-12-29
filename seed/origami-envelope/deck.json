@@ -1,0 +1,93 @@
+{
+  "id": "origami-envelope",
+  "title": "Origami: Envelope",
+  "description": "Beginner · starts from diamond. Level: beginner. Paper: a square big enough for the note. A 21 cm square (a sheet of printer paper trimmed square) holds a note card folded in thirds.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Envelope",
+      "subtitle": "Level: beginner. Paper: a square big enough for the note. A 21 cm square (a sheet of printer paper trimmed square) holds a note card folded in thirds.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "White side up. Turn the square so a corner points up (a diamond). Crease both diagonals.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Fold the left and right corners in so they meet at the center.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Fold the bottom corner up past the center, about two thirds of the way to the top. Its edges now overlap the side flaps.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Put your note in the pocket.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Fold the top corner down as the flap. Tuck it under the bottom flap, or seal it with a sticker.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "tip",
+      "layout": "text",
+      "title": "Tip",
+      "body": "For a tidier flap, fold the top corner down to the center first, then fold the whole flap down along the top edges of the side flaps.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

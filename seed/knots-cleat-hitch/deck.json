@@ -1,0 +1,102 @@
+{
+  "id": "knots-cleat-hitch",
+  "title": "Knots: Cleat Hitch",
+  "description": "Use it to tie a boat to a dock cleat. Type: hitch. Ties a line to a horn cleat on a dock or boat. Quick to tie, and easy to undo even under load.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Cleat Hitch",
+      "subtitle": "Type: hitch. Ties a line to a horn cleat on a dock or boat. Quick to tie, and easy to undo even under load.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-14-cleat-hitch",
+      "layout": "image",
+      "title": "",
+      "image": "14_cleat_hitch.jpg",
+      "caption": "A finished cleat hitch: a turn around the base, a diagonal over the top, and a locking hitch over the horn\n\nImage: Andree Stephan, CC BY 3.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Cleat_04.jpg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Take the line to the far horn of the cleat first, and wrap it fully around the base of the cleat.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Cross the line over the top of the cleat diagonally, and wrap under the other horn.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Cross diagonally back over the top again. You now have a figure eight over the top.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Make an underhand loop in the line (so the end lies under the standing part), and drop it over the horn.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Pull the end to lock it. The end should lie parallel to the previous diagonal.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "check",
+      "layout": "text",
+      "title": "Check",
+      "body": "One round wrap, one figure eight, and one locking hitch. More wraps add nothing and slow down untying.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

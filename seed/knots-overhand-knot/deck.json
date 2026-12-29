@@ -1,0 +1,92 @@
+{
+  "id": "knots-overhand-knot",
+  "title": "Knots: Overhand Knot",
+  "description": "Use it to stop a rope end fraying or slipping out. Type: stopper. The simplest knot, and the start of many others.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Overhand Knot",
+      "subtitle": "Type: stopper. The simplest knot, and the start of many others.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-01-overhand-knot-steps",
+      "layout": "image",
+      "title": "",
+      "image": "01_overhand_knot_steps.png",
+      "caption": "Tying an overhand knot in three steps: make a loop, pass the end through it, pull tight\n\nImage: QuasarFr, CC BY-SA 4.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Demi-noeud_arret.svg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Make a loop near the end of the rope.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Pass the working end through the loop.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Pull tight.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "use",
+      "layout": "text",
+      "title": "Use",
+      "body": "Stops a thread or rope end from fraying or slipping out of a hole.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "downside",
+      "layout": "text",
+      "title": "Downside",
+      "body": "It jams hard under load and is hard to untie. Use a figure-eight stopper instead when it will take a load.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

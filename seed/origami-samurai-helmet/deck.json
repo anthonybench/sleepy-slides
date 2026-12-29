@@ -1,0 +1,122 @@
+{
+  "id": "origami-samurai-helmet",
+  "title": "Origami: Samurai Helmet (Kabuto)",
+  "description": "Easy · starts from triangle. Level: easy. Paper: one square. A sheet of newspaper squared off makes one you can wear.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Samurai Helmet (Kabuto)",
+      "subtitle": "Level: easy. Paper: one square. A sheet of newspaper squared off makes one you can wear.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-10-samurai-helmet-steps",
+      "layout": "image",
+      "title": "",
+      "image": "10_samurai_helmet_steps.png",
+      "caption": "Samurai helmet in eight steps: fold a triangle, fold the corners down to a diamond, fold them up, fold the horns out, fold the brim up twice, and tuck the back layer inside\n\nImage: Ftiercel, CC0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Origami_helmet.svg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Colored side down. Fold in half diagonally into a triangle. Turn it so the long folded edge is at the top and the point is at the bottom.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Fold the top-left and top-right corners down to the bottom point. You have a diamond.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Fold the bottom points of those two front flaps up to the top point. You have two small triangles side by side.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4-horns",
+      "layout": "text",
+      "title": "Step 4 · Horns",
+      "body": "Fold each of those triangles' top points outward along a slanted line, so they point up and away from the center, like horns.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5-brim",
+      "layout": "text",
+      "title": "Step 5 · Brim",
+      "body": "The bottom point still has two layers. Fold the front layer up so its tip sits a little above the horizontal line under the horns.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-6",
+      "layout": "text",
+      "title": "Step 6",
+      "body": "Fold that same flap up again along the bottom edge of the horn flaps. This is the brim.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-7",
+      "layout": "text",
+      "title": "Step 7",
+      "body": "Fold the remaining back layer of the bottom point up inside the helmet (or behind it).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-8",
+      "layout": "text",
+      "title": "Step 8",
+      "body": "Open the bottom and put it on.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "knots-round-turn-and-two-half-hitches",
+  "title": "Knots: Round Turn and Two Half Hitches",
+  "description": "Use it to tie a load to a post or ring. Type: hitch. Ties a rope to a post, tree or ring so it holds a big load and unties easily.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Round Turn and Two Half Hitches",
+      "subtitle": "Type: hitch. Ties a rope to a post, tree or ring so it holds a big load and unties easily.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-08-round-turn-two-half-hitches",
+      "layout": "image",
+      "title": "",
+      "image": "08_round_turn_two_half_hitches.jpg",
+      "caption": "A round turn through a ring, finished with two half hitches around the standing part\n\nImage: Markus Bärlocher, Public domain, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Anderthalb_Rundt%C3%B6rn_mit_zwei_halben_Schl%C3%A4gen.jpg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Pass the working end around the post twice (a round turn). The round turn takes most of the load, and lets you hold a heavy pull while you tie.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Bring the working end around the standing part and tuck it through, making one half hitch.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Make a second half hitch the same way, in the same direction, beside the first.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Slide the half hitches up to the post and pull tight.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "check",
+      "layout": "text",
+      "title": "Check",
+      "body": "The two half hitches together look like a clove hitch around the standing part. If they look twisted, the second was tied in the wrong direction.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "use",
+      "layout": "text",
+      "title": "Use",
+      "body": "Mooring a boat to a ring, hanging a hammock, tying a dog's lead to a post.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "origami-tulip",
+  "title": "Origami: Tulip",
+  "description": "Beginner · starts from triangle + kite base. Level: beginner. Paper: two squares of the same size, one for the flower (red, yellow or pink) and one for the stem (green).",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Tulip",
+      "subtitle": "Level: beginner. Paper: two squares of the same size, one for the flower (red, yellow or pink) and one for the stem (green).",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-flower",
+      "layout": "title",
+      "title": "Flower",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "flower-1",
+      "layout": "text",
+      "title": "Flower · 1",
+      "body": "Colored side down. Fold in half diagonally into a triangle. Turn it so the long folded edge is at the bottom and the point is at the top.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "flower-2",
+      "layout": "text",
+      "title": "Flower · 2",
+      "body": "Fold the bottom-right corner up at a slant so its tip pokes up past the top point, a little to the right of it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "flower-3",
+      "layout": "text",
+      "title": "Flower · 3",
+      "body": "Fold the bottom-left corner up the same way, so its tip pokes up a little to the left. These are the outer petals, and the original top point is the middle petal.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "flower-4",
+      "layout": "text",
+      "title": "Flower · 4",
+      "body": "Turn over. Fold the left and right side corners behind (mountain) to round the flower, and fold the bottom point up a little behind.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-stem",
+      "layout": "title",
+      "title": "Stem",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "stem-1",
+      "layout": "text",
+      "title": "Stem · 1",
+      "body": "Make a kite base with the green square (see the Origami: Folding Basics deck), long point at the bottom.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "stem-2",
+      "layout": "text",
+      "title": "Stem · 2",
+      "body": "Fold the two long lower edges to the center line again. Do it once more if you want a thinner stem.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "stem-3",
+      "layout": "text",
+      "title": "Stem · 3",
+      "body": "Fold the stem in half lengthwise (left onto right).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "stem-4",
+      "layout": "text",
+      "title": "Stem · 4",
+      "body": "Pull the inner (top) part of the stem out to one side to make a leaf and press it flat.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-together",
+      "layout": "title",
+      "title": "Together",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "slide-the-stems-top-point-int",
+      "layout": "text",
+      "title": "",
+      "body": "Slide the stem's top point into the pocket at the back of the flower, or glue it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

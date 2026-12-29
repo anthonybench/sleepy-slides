@@ -1,0 +1,102 @@
+{
+  "id": "knots-alpine-butterfly",
+  "title": "Knots: Alpine Butterfly",
+  "description": "Use it to make a loop in the middle of a rope. Type: mid-line loop. Makes a fixed loop in the middle of a rope without needing an end. Takes a load in any direction.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Alpine Butterfly",
+      "subtitle": "Type: mid-line loop. Makes a fixed loop in the middle of a rope without needing an end. Takes a load in any direction.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-15-alpine-butterfly",
+      "layout": "image",
+      "title": "",
+      "image": "15_alpine_butterfly.jpg",
+      "caption": "An alpine butterfly loop tied in the middle of a rope, with a carabiner clipped into the loop\n\nImage: Mark A. Taff, CC BY-SA 3.0 US, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Alpine_butterfly_loop.jpg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Wrap the rope around your open hand three times, working toward your fingertips. Name the wraps 1 (near your wrist), 2 (middle) and 3 (near your fingertips).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Pick up wrap 2 (the middle one) and move it toward your fingertips, over wrap 3.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Pick up the wrap that's now in the middle (originally wrap 3), and pull it back over the others toward your wrist, then tuck it under all the wraps and out toward your fingertips. This is the loop.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Slide it off your hand. Hold the loop and pull both ends of the rope to tighten.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "check",
+      "layout": "text",
+      "title": "Check",
+      "body": "The loop comes out of the middle, and the two ends leave in opposite directions.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "use",
+      "layout": "text",
+      "title": "Use",
+      "body": "A hand loop to pull on, the \"pulley\" of a trucker's hitch, or isolating a damaged section of rope (put the damaged part in the loop).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

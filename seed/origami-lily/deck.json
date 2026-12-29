@@ -1,0 +1,113 @@
+{
+  "id": "origami-lily",
+  "title": "Origami: Lily",
+  "description": "Advanced · starts from frog base. Level: advanced. Paper: one square of kami, 15 cm or larger. Thin paper helps: there are many layers at the base.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Lily",
+      "subtitle": "Level: advanced. Paper: one square of kami, 15 cm or larger. Thin paper helps: there are many layers at the base.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Make a frog base (see the Origami: Folding Basics deck). The open, split end points up.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2-find-a-smooth-face",
+      "layout": "text",
+      "title": "Step 2 · Find a smooth face",
+      "body": "Swing flaps across like turning a page until the front face has no split down the middle.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3-narrow",
+      "layout": "text",
+      "title": "Step 3 · Narrow",
+      "body": "Fold the lower-left and lower-right edges of the front layer to the center line.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Turn the next page and repeat step 3. Do it on all four smooth faces.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5-petals",
+      "layout": "text",
+      "title": "Step 5 · Petals",
+      "body": "At the top there are four points. Fold one down, out over the front. Turn the page and fold the next down. Do all four.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-6-curl",
+      "layout": "text",
+      "title": "Step 6 · Curl",
+      "body": "Roll each petal around a pencil to curl it outward.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-7",
+      "layout": "text",
+      "title": "Step 7",
+      "body": "Gently spread the petals evenly. Done.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "tip",
+      "layout": "text",
+      "title": "Tip",
+      "body": "If the base won't narrow neatly, your frog base is off. Re-crease the petal folds sharply and try again.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

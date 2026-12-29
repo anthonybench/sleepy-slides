@@ -1,0 +1,138 @@
+{
+  "id": "knots-clove-hitch",
+  "title": "Knots: Clove Hitch",
+  "description": "Use it to tie to a post, quickly and adjustably. Type: hitch. Quick to tie to a post or rail, and easy to adjust.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Clove Hitch",
+      "subtitle": "Type: hitch. Quick to tie to a post or rail, and easy to adjust.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-07-clove-hitch",
+      "layout": "image",
+      "title": "",
+      "image": "07_clove_hitch.png",
+      "caption": "A clove hitch around a post: two wraps, crossing on the front, with the ends leaving in opposite directions\n\nImage: Hella (de.wikipedia), CC BY-SA 3.0 (relicensed from GFDL), via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Clove_hitch.png"
+    },
+    {
+      "id": "section-around-a-post",
+      "layout": "title",
+      "title": "Around a post",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "around-a-post-1",
+      "layout": "text",
+      "title": "Around a post · 1",
+      "body": "Wrap the working end around the post.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "around-a-post-2",
+      "layout": "text",
+      "title": "Around a post · 2",
+      "body": "Cross over the standing part and wrap around the post again.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "around-a-post-3",
+      "layout": "text",
+      "title": "Around a post · 3",
+      "body": "Tuck the working end under the second wrap, so it exits beside the first wrap and the two ends leave in opposite directions.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "around-a-post-4",
+      "layout": "text",
+      "title": "Around a post · 4",
+      "body": "Pull both ends.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-dropped-over-a-post-from-the-end-of-a-pole",
+      "layout": "title",
+      "title": "Dropped over a post (from the end of a pole)",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "dropped-over-a-post-from-the-end-of-a-pole-1",
+      "layout": "text",
+      "title": "Dropped over a post (from the end of a pole) · 1",
+      "body": "Make two loops in the same direction, side by side.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "dropped-over-a-post-from-the-end-of-a-pole-2",
+      "layout": "text",
+      "title": "Dropped over a post (from the end of a pole) · 2",
+      "body": "Put the second loop behind the first.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "dropped-over-a-post-from-the-end-of-a-pole-3",
+      "layout": "text",
+      "title": "Dropped over a post (from the end of a pole) · 3",
+      "body": "Slip both over the post and pull tight.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "downside",
+      "layout": "text",
+      "title": "Downside",
+      "body": "It can slip when the load changes direction or rolls the post. Add a half hitch around the standing part if it matters.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

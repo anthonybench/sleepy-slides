@@ -1,0 +1,112 @@
+{
+  "id": "origami-dog-face",
+  "title": "Origami: Dog Face",
+  "description": "Beginner · starts from triangle. Level: beginner. Paper: one square, any size. Brown or gray kami looks best.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Dog Face",
+      "subtitle": "Level: beginner. Paper: one square, any size. Brown or gray kami looks best.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-02-dog-face-steps",
+      "layout": "image",
+      "title": "",
+      "image": "02_dog_face_steps.png",
+      "caption": "Dog face in five steps: a diamond, folded to a triangle, creased in half, ears folded down, then the finished face\n\nImage: Georgejem, CC BY-SA 4.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Origami_Dog_Face_Instructions.png"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Colored side down. Fold in half diagonally into a triangle. Turn it so the long folded edge is at the top and the point is at the bottom.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Crease the triangle in half from left to right, then unfold. This marks the center.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3-ears",
+      "layout": "text",
+      "title": "Step 3 · Ears",
+      "body": "Fold the top-left corner down at a slant so it hangs beside the face, about a third of the way down. Fold the top-right corner down to match.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4-chin",
+      "layout": "text",
+      "title": "Step 4 · Chin",
+      "body": "Fold the front layer of the bottom point up a little.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5-nose",
+      "layout": "text",
+      "title": "Step 5 · Nose",
+      "body": "Fold the very tip of the remaining bottom point up a little behind (mountain), or just blunt it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-6",
+      "layout": "text",
+      "title": "Step 6",
+      "body": "Draw eyes and a nose.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-the-ears-at-different-ang",
+      "layout": "text",
+      "title": "",
+      "body": "Fold the ears at different angles and the dog gets a different personality.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

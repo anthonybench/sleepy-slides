@@ -1,0 +1,103 @@
+{
+  "id": "origami-waterbomb-balloon",
+  "title": "Origami: Waterbomb Balloon",
+  "description": "Easy · starts from waterbomb base. Level: easy. Paper: one square of kami (thin paper inflates best).",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Waterbomb Balloon",
+      "subtitle": "Level: easy. Paper: one square of kami (thin paper inflates best).",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Make a waterbomb base (see the Origami: Folding Basics deck), point up.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Fold the bottom-left and bottom-right corners of the front layer up to the top point. Turn over and repeat. You have a diamond.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Fold the left and right corners of the front layer in to the center line. Turn over and repeat.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "At the top are small loose flaps. Fold each one down over the side flap next to it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Tuck each of those small triangles into the pocket of the flap below it. Turn over and repeat steps 4 and 5.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-6",
+      "layout": "text",
+      "title": "Step 6",
+      "body": "There is a small hole at the bottom point. Blow into it sharply, and the balloon inflates into a cube.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "for-a-real-water-bomb-fill-it",
+      "layout": "text",
+      "title": "",
+      "body": "For a real water bomb, fill it with water from a tap instead. It holds long enough to throw.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

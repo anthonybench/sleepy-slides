@@ -1,0 +1,132 @@
+{
+  "id": "origami-jumping-frog",
+  "title": "Origami: Jumping Frog",
+  "description": "Easy · starts from half square. Level: easy. Paper: half a square (a 1 by 2 rectangle). Cut a square in half, or use an index card trimmed to 1:2. Stiffer paper jumps better.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Jumping Frog",
+      "subtitle": "Level: easy. Paper: half a square (a 1 by 2 rectangle). Cut a square in half, or use an index card trimmed to 1:2. Stiffer paper jumps better.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-11-jumping-frog-steps",
+      "layout": "image",
+      "title": "",
+      "image": "11_jumping_frog_steps.png",
+      "caption": "Jumping frog from a 1 by 2 rectangle in nine steps: crease an X at one end, collapse it into a waterbomb base, fold the front legs, fold the sides in, and pleat the back to make the spring\n\nImage: Ftiercel, Public domain, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Origami_frog.svg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Hold the rectangle upright, short edge at the top.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Fold the top-left corner down to the right edge, and unfold. Fold the top-right corner down to the left edge, and unfold. You have an \"X\" at the top.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Turn over. Fold the top edge down through the center of the \"X\" (so the fold passes through the X's crossing point), and unfold.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Turn back over. Collapse the top into a waterbomb base: push the sides of the \"X\" in so the top becomes a triangle sitting on the rest of the rectangle.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5-front-legs",
+      "layout": "text",
+      "title": "Step 5 · Front legs",
+      "body": "Fold each bottom corner of the triangle's front layer up to its top point.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-6",
+      "layout": "text",
+      "title": "Step 6",
+      "body": "Fold the left and right edges of the rectangle below to the center line.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-7-back",
+      "layout": "text",
+      "title": "Step 7 · Back",
+      "body": "Fold the bottom edge up so it meets the bottom of the triangle.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-8-spring",
+      "layout": "text",
+      "title": "Step 8 · Spring",
+      "body": "Fold that same flap back down in half, so its edge meets the fold you just made. This is a pleat (a \"Z\" from the side).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-9",
+      "layout": "text",
+      "title": "Step 9",
+      "body": "Turn over. Press the back edge down with your finger and slide off. The frog jumps.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

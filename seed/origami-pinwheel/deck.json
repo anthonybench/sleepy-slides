@@ -1,0 +1,148 @@
+{
+  "id": "origami-pinwheel",
+  "title": "Origami: Pinwheel",
+  "description": "Intermediate · starts from windmill base. Level: intermediate (the collapse takes practice). Paper: one square. No cutting.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Pinwheel",
+      "subtitle": "Level: intermediate (the collapse takes practice). Paper: one square. No cutting.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-14-pinwheel-steps",
+      "layout": "image",
+      "title": "",
+      "image": "14_pinwheel_steps.png",
+      "caption": "Pinwheel in thirteen steps: crease a grid, fold the edges to the center, pull out the corners into a windmill base, then fold two opposite points to make the pinwheel\n\nImage: Ftiercel, Public domain, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Origami_windmill.svg"
+    },
+    {
+      "id": "section-windmill-base",
+      "layout": "title",
+      "title": "Windmill base",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "windmill-base-1",
+      "layout": "text",
+      "title": "Windmill base · 1",
+      "body": "Crease both book folds (edge to edge both ways), and unfold.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "windmill-base-2",
+      "layout": "text",
+      "title": "Windmill base · 2",
+      "body": "Fold the top and bottom edges to the center line, crease, unfold.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "windmill-base-3",
+      "layout": "text",
+      "title": "Windmill base · 3",
+      "body": "Fold the left and right edges to the center line, crease, unfold. You now have a 4 by 4 grid of creases.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "windmill-base-4",
+      "layout": "text",
+      "title": "Windmill base · 4",
+      "body": "Crease both diagonals of the middle 2 by 2 square only. Each diagonal runs from one corner of that middle square to the opposite corner.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "windmill-base-5",
+      "layout": "text",
+      "title": "Windmill base · 5",
+      "body": "Fold the top and bottom edges to the center again and keep them there.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "windmill-base-6",
+      "layout": "text",
+      "title": "Windmill base · 6",
+      "body": "Now fold the left and right edges to the center too. They won't go flat by themselves: at each of the four corners, pull the hidden inner corner out sideways so it forms a triangle sticking out, and press it flat. You have a square with four triangular points: two on the left, two on the right.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-pinwheel",
+      "layout": "title",
+      "title": "Pinwheel",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "pinwheel-7",
+      "layout": "text",
+      "title": "Pinwheel · 7",
+      "body": "Fold the top-right point up. Fold the bottom-left point down.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "pinwheel-8",
+      "layout": "text",
+      "title": "Pinwheel · 8",
+      "body": "The four points now swirl around the center. Done.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "to-make-it-spin-pin-the-cente",
+      "layout": "text",
+      "title": "",
+      "body": "To make it spin, pin the center loosely to a pencil eraser or a stick.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

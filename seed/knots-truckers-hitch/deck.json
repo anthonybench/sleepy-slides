@@ -1,0 +1,112 @@
+{
+  "id": "knots-truckers-hitch",
+  "title": "Knots: Trucker's Hitch",
+  "description": "Use it to cinch a load down tight. Type: tensioning system. Acts like a 2:1 pulley so you can cinch a load down very tight.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Trucker's Hitch",
+      "subtitle": "Type: tensioning system. Acts like a 2:1 pulley so you can cinch a load down very tight.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-10-truckers-hitch",
+      "layout": "image",
+      "title": "",
+      "image": "10_truckers_hitch.jpg",
+      "caption": "A trucker's hitch: an alpine butterfly loop in the standing part acts as the pulley, the end runs around a ring and back through the loop, then is tied off\n\nImage: Mindbuilder, CC BY-SA 3.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:TruckersHitchUsingAlpineButterfly2.jpg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Tie one end to an anchor (a bowline or round turn and two half hitches).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Run the rope over the load. Partway along, make a loop in the standing part. The easy way is a slipped overhand knot or an alpine butterfly. This loop is your pulley.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Pass the working end around the second anchor (a hook or rail).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Bring the end back up through the loop from step 2.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Pull the end down hard. The rope tightens with double force.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-6",
+      "layout": "text",
+      "title": "Step 6",
+      "body": "Pinch the rope at the loop to hold the tension. Tie it off below the loop with two half hitches.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "use",
+      "layout": "text",
+      "title": "Use",
+      "body": "Securing loads on a truck, roof rack or trailer, or a tight tarp ridgeline.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

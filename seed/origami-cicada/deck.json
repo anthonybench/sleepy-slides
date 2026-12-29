@@ -1,0 +1,103 @@
+{
+  "id": "origami-cicada",
+  "title": "Origami: Cicada (Semi)",
+  "description": "Beginner · starts from triangle. Level: beginner. Paper: one square. A classic Japanese first fold.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Cicada (Semi)",
+      "subtitle": "Level: beginner. Paper: one square. A classic Japanese first fold.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Colored side down. Fold in half diagonally into a triangle. Turn it so the long folded edge is at the bottom and the point is at the top.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Fold the bottom-left and bottom-right corners up to the top point. You have a diamond.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3-wings",
+      "layout": "text",
+      "title": "Step 3 · Wings",
+      "body": "Fold each of those two flaps back down along a slanted line, so their tips point down and outward and stick out a little past the bottom edge. The wings now spread from the middle.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4-head",
+      "layout": "text",
+      "title": "Step 4 · Head",
+      "body": "The top point has two loose layers. Fold the front layer down so a band of it covers the top of the wings, leaving about a centimeter of the second layer showing above it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Fold the second layer down too, so its edge sits about a centimeter above the first. You see two stripes at the head.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-6",
+      "layout": "text",
+      "title": "Step 6",
+      "body": "Fold the left and right sides behind (mountain) to narrow the body.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-7",
+      "layout": "text",
+      "title": "Step 7",
+      "body": "Done. Draw eyes on the head stripe if you like.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "knots-figure-eight-stopper",
+  "title": "Knots: Figure-Eight Stopper",
+  "description": "Use it to stop a rope pulling through a hole. Type: stopper. Bigger than an overhand and much easier to untie.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Figure-Eight Stopper",
+      "subtitle": "Type: stopper. Bigger than an overhand and much easier to untie.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-02-figure-eight-stopper",
+      "layout": "image",
+      "title": "",
+      "image": "02_figure_eight_stopper.svg",
+      "caption": "A finished figure-eight stopper knot\n\nImage: Lucasbosch, CC BY-SA 3.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Figure-eight_knot.svg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Make a loop near the end, with the working end crossing over the standing part.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Bring the working end around behind the standing part.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Pass it down through the loop from the front.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Pull tight. It looks like the number 8.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "use",
+      "layout": "text",
+      "title": "Use",
+      "body": "The ends of sheets on a sailboat, any rope running through a pulley or eyelet, and the start of the figure-eight loop.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

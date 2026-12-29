@@ -1,0 +1,138 @@
+{
+  "id": "knots-figure-eight-loop",
+  "title": "Knots: Figure-Eight Loop (Figure-Eight Follow-Through)",
+  "description": "Use it to make a strong, secure loop. Type: loop knot. Very strong and easy to check by eye. Hard to untie after a heavy load.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Figure-Eight Loop (Figure-Eight Follow-Through)",
+      "subtitle": "Type: loop knot. Very strong and easy to check by eye. Hard to untie after a heavy load.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-06-figure-eight-loop",
+      "layout": "image",
+      "title": "",
+      "image": "06_figure_eight_loop.jpg",
+      "caption": "A finished figure-eight loop tied on a bight\n\nImage: WikipedianYknOK, CC BY-SA 3.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Figure-of-eight_loop_2_WPK.jpg"
+    },
+    {
+      "id": "section-on-a-bight-loop-anywhere-you-can-reach-the",
+      "layout": "title",
+      "title": "On a bight (loop anywhere you can reach the end)",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "on-a-bight-loop-anywhere-you-can-reach-the-end-1",
+      "layout": "text",
+      "title": "On a bight (loop anywhere you can reach the end) · 1",
+      "body": "Fold the rope into a bight long enough for the loop.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "on-a-bight-loop-anywhere-you-can-reach-the-end-2",
+      "layout": "text",
+      "title": "On a bight (loop anywhere you can reach the end) · 2",
+      "body": "Tie a figure-eight stopper using the doubled rope as if it were one strand.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "on-a-bight-loop-anywhere-you-can-reach-the-end-3",
+      "layout": "text",
+      "title": "On a bight (loop anywhere you can reach the end) · 3",
+      "body": "Pull each of the four strands tight.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-follow-through-around-a-ring-post-or-harne",
+      "layout": "title",
+      "title": "Follow-through (around a ring, post or harness)",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "follow-through-around-a-ring-post-or-harness-1",
+      "layout": "text",
+      "title": "Follow-through (around a ring, post or harness) · 1",
+      "body": "Tie a loose figure-eight stopper about an arm's length from the end.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "follow-through-around-a-ring-post-or-harness-2",
+      "layout": "text",
+      "title": "Follow-through (around a ring, post or harness) · 2",
+      "body": "Pass the end around or through the object.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "follow-through-around-a-ring-post-or-harness-3",
+      "layout": "text",
+      "title": "Follow-through (around a ring, post or harness) · 3",
+      "body": "Trace the end back through the knot, following the first strand exactly, alongside it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "follow-through-around-a-ring-post-or-harness-4",
+      "layout": "text",
+      "title": "Follow-through (around a ring, post or harness) · 4",
+      "body": "Pull all four strands tight.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "check",
+      "layout": "text",
+      "title": "Check",
+      "body": "Every part of the knot is two parallel strands. Leave a tail of at least 10 rope thicknesses.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

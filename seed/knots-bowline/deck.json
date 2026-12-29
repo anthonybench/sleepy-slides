@@ -1,0 +1,122 @@
+{
+  "id": "knots-bowline",
+  "title": "Knots: Bowline",
+  "description": "Use it to make a fixed loop that won't slip. Type: loop knot. \"The king of knots\": a fixed loop that won't slip or jam, and unties easily even after a heavy load.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Bowline",
+      "subtitle": "Type: loop knot. \"The king of knots\": a fixed loop that won't slip or jam, and unties easily even after a heavy load.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-05-bowline-steps",
+      "layout": "image",
+      "title": "",
+      "image": "05_bowline_steps.png",
+      "caption": "Tying a bowline in five steps: make a small loop, pass the end up through it, around behind the standing part, and back down through the loop\n\nImage: Buz11, CC BY-SA 4.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Bowline_tying.png"
+    },
+    {
+      "id": "the-rhyme-the-rabbit-comes-o",
+      "layout": "text",
+      "title": "",
+      "body": "The rhyme: \"The rabbit comes out of the hole, goes around the tree, and back down the hole.\"",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Make a small overhand loop in the standing part (the \"hole\"), with the long standing part (the \"tree\") above it. Leave enough rope below for the size of loop you want.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Pass the working end (the \"rabbit\") up through the hole from underneath.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Take it around behind the standing part (the tree).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Pass it back down through the hole.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Hold the working end and the loop's side together, and pull the standing part to tighten.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "check",
+      "layout": "text",
+      "title": "Check",
+      "body": "The working end should end up inside the main loop. If it's outside, it's a \"cowboy\" bowline: still OK, but less tidy.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "downside",
+      "layout": "text",
+      "title": "Downside",
+      "body": "It can shake loose when not under load. For safety, tie an overhand knot with the tail around the loop's side.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "knots-rope-basics",
+  "title": "Knots: Rope Basics",
+  "description": "Start here: the words every knot deck uses (parts of a rope, kinds of knots) and how to tie one well.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Rope Basics",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-parts-of-a-rope",
+      "layout": "title",
+      "title": "Parts of a rope",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "working-end",
+      "layout": "text",
+      "title": "Working end",
+      "body": "The end you tie with.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "standing-part",
+      "layout": "text",
+      "title": "Standing part",
+      "body": "The rest of the rope, usually the part under load.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "bight",
+      "layout": "text",
+      "title": "Bight",
+      "body": "A U-shaped bend in the rope where it doesn't cross itself.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "loop",
+      "layout": "text",
+      "title": "Loop",
+      "body": "A bend where the rope does cross itself.\n\n• Overhand loop: the working end crosses on top of the standing part.\n• Underhand loop: the working end crosses under it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "turn",
+      "layout": "text",
+      "title": "Turn",
+      "body": "One pass of rope around an object.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "round-turn",
+      "layout": "text",
+      "title": "Round turn",
+      "body": "One and a half wraps, so the rope fully circles the object.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-kinds-of-knots",
+      "layout": "title",
+      "title": "Kinds of knots",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "stopper",
+      "layout": "text",
+      "title": "Stopper",
+      "body": "A lump at the end of a rope.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "bend",
+      "layout": "text",
+      "title": "Bend",
+      "body": "Joins two ropes.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "hitch",
+      "layout": "text",
+      "title": "Hitch",
+      "body": "Ties a rope to an object, like a post, ring or another rope.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "loop-knot",
+      "layout": "text",
+      "title": "Loop knot",
+      "body": "Makes a loop that you drop over something.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-doing-it-right",
+      "layout": "title",
+      "title": "Doing it right",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "dress-the-knot-arrange-the-st",
+      "layout": "text",
+      "title": "",
+      "body": "Dress the knot: arrange the strands neatly so none cross where they shouldn't.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "set-it-pull-each-strand-tight",
+      "layout": "text",
+      "title": "",
+      "body": "Set it: pull each strand tight, one at a time.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "tail",
+      "layout": "text",
+      "title": "Tail",
+      "body": "Leave a working-end tail at least 10 times the rope's thickness.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "check-the-knot-against-its-pic",
+      "layout": "text",
+      "title": "",
+      "body": "Check the knot against its picture in your head every time. A knot that looks wrong is wrong.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "practice-each-knot-until-you-c",
+      "layout": "text",
+      "title": "",
+      "body": "Practice each knot until you can tie it with your eyes closed.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "safety",
+      "layout": "text",
+      "title": "Safety",
+      "body": "These decks are for everyday use. Climbing, rescue and anything that holds a person need hands-on training and proper gear.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

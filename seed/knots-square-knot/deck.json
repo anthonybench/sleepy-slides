@@ -1,0 +1,112 @@
+{
+  "id": "knots-square-knot",
+  "title": "Knots: Square Knot (Reef Knot)",
+  "description": "Use it to tie a bundle or bandage closed. Type: binding knot. \"Right over left, left over right.\"",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Square Knot (Reef Knot)",
+      "subtitle": "Type: binding knot. \"Right over left, left over right.\"",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-03-square-knot",
+      "layout": "image",
+      "title": "",
+      "image": "03_square_knot.svg",
+      "caption": "A square (reef) knot: two interlocking bights, each end beside its own standing part\n\nImage: Lucasbosch, CC BY-SA 3.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Reef_knot.svg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Hold one end in each hand.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Cross the right end over the left end and tuck it under (the first half of tying a shoe).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Cross the end now on the left over the end on the right, and tuck it under again.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Pull both ends to tighten.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "check",
+      "layout": "text",
+      "title": "Check",
+      "body": "Each end exits beside its own standing part, and the two U-shaped bights interlock. If the ends come out on opposite sides (diagonally), you've tied a granny knot, which slips. Untie it and swap the cross in step 3.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "use",
+      "layout": "text",
+      "title": "Use",
+      "body": "Tying a parcel, a bandage or a sail reef around something.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "never-use-it-to-join-two-ropes",
+      "layout": "text",
+      "title": "",
+      "body": "Never use it to join two ropes that will take a load. It can spill apart. Use a sheet bend.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

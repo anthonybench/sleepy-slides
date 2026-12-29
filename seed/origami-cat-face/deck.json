@@ -1,0 +1,103 @@
+{
+  "id": "origami-cat-face",
+  "title": "Origami: Cat Face",
+  "description": "Beginner · starts from triangle. Level: beginner. Paper: one square, any size.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Cat Face",
+      "subtitle": "Level: beginner. Paper: one square, any size.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Colored side down. Fold in half diagonally into a triangle. Turn it so the long folded edge is at the bottom and the point is at the top.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Crease the triangle in half from left to right, then unfold.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Fold the bottom-left and bottom-right corners up to the top point. You have a diamond.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4-ears",
+      "layout": "text",
+      "title": "Step 4 · Ears",
+      "body": "Fold each of those two flaps back down and outward along a slanted line, so the tips stick up and out past the sides of the head, like ears. Make both match.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Fold the top point (all layers) down behind the head to flatten the top between the ears.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-6",
+      "layout": "text",
+      "title": "Step 6",
+      "body": "Fold the bottom point up behind (mountain) to round off the chin.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-7",
+      "layout": "text",
+      "title": "Step 7",
+      "body": "Turn over if needed so the ears are in front. Draw eyes, a nose and whiskers.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

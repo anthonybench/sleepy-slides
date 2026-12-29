@@ -1,0 +1,178 @@
+{
+  "id": "origami-sonobe-cube",
+  "title": "Origami: Sonobe Cube",
+  "description": "Intermediate · starts from 6 squares. Level: intermediate. Paper: six squares of the same size, ideally three colors (two of each). It's modular origami: identical units that lock together without glue.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Sonobe Cube",
+      "subtitle": "Level: intermediate. Paper: six squares of the same size, ideally three colors (two of each). It's modular origami: identical units that lock together without glue.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-17-sonobe-unit-steps",
+      "layout": "image",
+      "title": "",
+      "image": "17_sonobe_unit_steps.png",
+      "caption": "Folding one Sonobe unit (steps 1 to 10), and joining three units around one corner (steps 11 and 12). Dashed lines are valley folds, dotted lines are mountain folds\n\nImage: Cmglee (CMG Lee), CC BY-SA 4.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Sonobe_folding_assembly.svg"
+    },
+    {
+      "id": "section-fold-six-units",
+      "layout": "title",
+      "title": "Fold six units",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "for-each-square-colored-side",
+      "layout": "text",
+      "title": "",
+      "body": "For each square, colored side down:",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-six-units-1",
+      "layout": "text",
+      "title": "Fold six units · 1",
+      "body": "Fold in half (book fold), and unfold. Fold the left and right edges to the center crease.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-six-units-2",
+      "layout": "text",
+      "title": "Fold six units · 2",
+      "body": "Fold the bottom-left corner up so it touches the right folded edge. Fold the top-right corner down so it touches the left folded edge.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-six-units-3",
+      "layout": "text",
+      "title": "Fold six units · 3",
+      "body": "Fold those two small corner triangles in again along the edges of the flaps.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-six-units-4",
+      "layout": "text",
+      "title": "Fold six units · 4",
+      "body": "Unfold the big triangles from step 2 (keeping the small step 3 folds), and tuck the corners under the flaps instead. You have a parallelogram with a pocket at each end.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-six-units-5",
+      "layout": "text",
+      "title": "Fold six units · 5",
+      "body": "Turn over. Fold the left point up to the top edge, and fold the right point down to the bottom edge. You now have a square in the middle with a triangle tab at each end.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-six-units-6",
+      "layout": "text",
+      "title": "Fold six units · 6",
+      "body": "Unfold step 5. Each unit is a square center with two tabs and two pockets.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "every-unit-must-be-folded-the",
+      "layout": "text",
+      "title": "",
+      "body": "Every unit must be folded the same way. Check them side by side.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-assemble",
+      "layout": "title",
+      "title": "Assemble",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "assemble-1",
+      "layout": "text",
+      "title": "Assemble · 1",
+      "body": "Each unit forms one face of the cube. Its tabs go into the pockets of the units beside it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "assemble-2",
+      "layout": "text",
+      "title": "Assemble · 2",
+      "body": "Start with three units around one corner: tuck one unit's tab into the next unit's pocket, and repeat around the corner so the three faces meet.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "assemble-3",
+      "layout": "text",
+      "title": "Assemble · 3",
+      "body": "Keep adding units, tab into pocket, so each tab tucks into a neighbor. Opposite faces get the same color.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "assemble-4",
+      "layout": "text",
+      "title": "Assemble · 4",
+      "body": "The last unit is the tricky one. Ease its tabs in slowly. The cube locks tight.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

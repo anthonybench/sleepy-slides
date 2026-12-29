@@ -1,0 +1,112 @@
+{
+  "id": "knots-sheet-bend",
+  "title": "Knots: Sheet Bend",
+  "description": "Use it to join two ropes, even of different sizes. Type: bend. Joins two ropes, and works even when they're different thicknesses.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Sheet Bend",
+      "subtitle": "Type: bend. Joins two ropes, and works even when they're different thicknesses.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-04-sheet-bend",
+      "layout": "image",
+      "title": "",
+      "image": "04_sheet_bend.jpg",
+      "caption": "A sheet bend joining two ropes: one rope forms a bight, the other passes up through it, around both legs and under itself\n\nImage: USCG PTC Developer, CC0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Sheet_Bend_-_ABoK_1431_-_USCG.jpg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Make a bight in the end of the thicker rope (rope A). Hold it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Pass the end of the thinner rope (rope B) up through the bight from behind.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Wrap rope B around behind both legs of the bight.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Tuck rope B under itself, across the front of the bight (not through the bight).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Pull the standing parts to tighten.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "check",
+      "layout": "text",
+      "title": "Check",
+      "body": "Both short ends should be on the same side of the knot. If they're on opposite sides, it's a \"left-handed\" sheet bend, which is weaker.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "double-sheet-bend",
+      "layout": "text",
+      "title": "Double sheet bend",
+      "body": "For slippery rope or very different sizes, wrap around the bight twice in step 3 before tucking.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

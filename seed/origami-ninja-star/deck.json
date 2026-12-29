@@ -1,0 +1,188 @@
+{
+  "id": "origami-ninja-star",
+  "title": "Origami: Ninja Star (Shuriken)",
+  "description": "Intermediate · starts from 2 squares. Level: intermediate. Paper: two squares of the same size. Two colors look best.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Ninja Star (Shuriken)",
+      "subtitle": "Level: intermediate. Paper: two squares of the same size. Two colors look best.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-16-ninja-star",
+      "layout": "image",
+      "title": "",
+      "image": "16_ninja_star.jpg",
+      "caption": "A finished two-unit origami ninja star (shuriken) in white paper\n\nImage: Speeddemon92, Public domain, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Origami_Ninja_Star.jpg"
+    },
+    {
+      "id": "section-make-two-units",
+      "layout": "title",
+      "title": "Make two units",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "for-each-square",
+      "layout": "text",
+      "title": "",
+      "body": "For each square:",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "make-two-units-1",
+      "layout": "text",
+      "title": "Make two units · 1",
+      "body": "Fold in half (book fold), and unfold.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "make-two-units-2",
+      "layout": "text",
+      "title": "Make two units · 2",
+      "body": "Fold the left and right edges to that center crease.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "make-two-units-3",
+      "layout": "text",
+      "title": "Make two units · 3",
+      "body": "Fold in half along the center again. You have a long, thick strip. Turn it so it's horizontal.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "make-two-units-4",
+      "layout": "text",
+      "title": "Make two units · 4",
+      "body": "Fold it in half end to end to crease the middle, and unfold.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "make-two-units-5",
+      "layout": "text",
+      "title": "Make two units · 5",
+      "body": "Fold the left end so it points down: fold along a 45° line that starts at the middle crease on the top edge.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "make-two-units-6",
+      "layout": "text",
+      "title": "Make two units · 6",
+      "body": "Fold the right end so it points up: fold along a 45° line that starts at the middle crease on the bottom edge. The strip now looks like a \"Z\".",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "make-two-units-7",
+      "layout": "text",
+      "title": "Make two units · 7",
+      "body": "Fold each end into a point by folding its tip corner in at 45° (a triangle), so the end tapers.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "important",
+      "layout": "text",
+      "title": "Important",
+      "body": "Make the second unit a mirror image of the first. In steps 5 and 6, fold the left end up and the right end down. If both units are the same, they won't lock.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-lock-them",
+      "layout": "title",
+      "title": "Lock them",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "lock-them-1",
+      "layout": "text",
+      "title": "Lock them · 1",
+      "body": "Lay one unit across the other to form an \"X\", the plain sides facing each other.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "lock-them-2",
+      "layout": "text",
+      "title": "Lock them · 2",
+      "body": "Fold each point of the bottom unit over the top unit and tuck it into the pocket in front of it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "lock-them-3",
+      "layout": "text",
+      "title": "Lock them · 3",
+      "body": "Turn over. Tuck in the other unit's points the same way.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "lock-them-4",
+      "layout": "text",
+      "title": "Lock them · 4",
+      "body": "Done. Throw it gently (not at faces).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

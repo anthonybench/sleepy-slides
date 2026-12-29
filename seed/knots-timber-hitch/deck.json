@@ -1,0 +1,102 @@
+{
+  "id": "knots-timber-hitch",
+  "title": "Knots: Timber Hitch",
+  "description": "Use it to drag a log or bundle. Type: hitch. Holds tight around a log or bundle while pulled, and falls apart when slack.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Timber Hitch",
+      "subtitle": "Type: hitch. Holds tight around a log or bundle while pulled, and falls apart when slack.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-13-timber-hitch-steps",
+      "layout": "image",
+      "title": "",
+      "image": "13_timber_hitch_steps.jpg",
+      "caption": "Tying a timber hitch: pass the rope around the log and the standing part (left), then twist the end around itself several times (right)\n\nImage: Chris 73, CC BY-SA 3.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Timber_Hitch_HowTo.jpg"
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Pass the rope around the log.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Wrap the working end around the standing part once.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Twist (wrap) the working end around itself three or more times, working back along the loop around the log.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Pull the standing part. The loop tightens around the log.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "use",
+      "layout": "text",
+      "title": "Use",
+      "body": "Dragging logs, lifting bundles of poles, starting some lashings.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "tip",
+      "layout": "text",
+      "title": "Tip",
+      "body": "To drag a long log straight, add a half hitch near the front end of the log too (\"killick hitch\").",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

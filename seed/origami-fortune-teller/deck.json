@@ -1,0 +1,186 @@
+{
+  "id": "origami-fortune-teller",
+  "title": "Origami: Fortune Teller (Cootie Catcher)",
+  "description": "Beginner · starts from blintz. Level: beginner. Paper: a square of printer paper, about 20 cm, plain or white on both sides so you can write on it.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Fortune Teller (Cootie Catcher)",
+      "subtitle": "Level: beginner. Paper: a square of printer paper, about 20 cm, plain or white on both sides so you can write on it.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-07-fortune-teller-steps",
+      "layout": "image",
+      "title": "",
+      "image": "07_fortune_teller_steps.png",
+      "caption": "Folding a fortune teller: cut a square from a sheet, crease both diagonals, fold the corners to the center, turn over and repeat, fold in half, and open it out\n\nImage: MichaelPhilip, Public domain, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Fortuneteller_mgx.svg"
+    },
+    {
+      "id": "section-fold-it",
+      "layout": "title",
+      "title": "Fold it",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-it-1",
+      "layout": "text",
+      "title": "Fold it · 1",
+      "body": "Crease both diagonals.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-it-2",
+      "layout": "text",
+      "title": "Fold it · 2",
+      "body": "Fold all four corners to the center (a blintz).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-it-3",
+      "layout": "text",
+      "title": "Fold it · 3",
+      "body": "Turn over. Fold all four new corners to the center again.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-it-4",
+      "layout": "text",
+      "title": "Fold it · 4",
+      "body": "Crease it in half both ways (book folds), and unfold.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-it-5",
+      "layout": "text",
+      "title": "Fold it · 5",
+      "body": "Turn over. Four square flaps face you, each with a pocket underneath.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-it-6",
+      "layout": "text",
+      "title": "Fold it · 6",
+      "body": "Push your thumbs and index fingers into the four pockets and push the points together. It opens and closes in two directions.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-fill-it-in",
+      "layout": "title",
+      "title": "Fill it in",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "on-the-four-outside-squares-w",
+      "layout": "text",
+      "title": "",
+      "body": "On the four outside squares, write four colors.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "on-the-eight-inside-triangles",
+      "layout": "text",
+      "title": "",
+      "body": "On the eight inside triangles, write the numbers 1 to 8.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "under-each-of-the-eight-inside",
+      "layout": "text",
+      "title": "",
+      "body": "Under each of the eight inside flaps, write a fortune.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-play",
+      "layout": "title",
+      "title": "Play",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "play-1",
+      "layout": "text",
+      "title": "Play · 1",
+      "body": "A friend picks a color. Spell it out, opening and closing once per letter.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "play-2",
+      "layout": "text",
+      "title": "Play · 2",
+      "body": "They pick a number they can see. Open and close that many times.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "play-3",
+      "layout": "text",
+      "title": "Play · 3",
+      "body": "They pick a number again. Lift that flap and read the fortune.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

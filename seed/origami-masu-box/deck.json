@@ -1,0 +1,123 @@
+{
+  "id": "origami-masu-box",
+  "title": "Origami: Masu Box",
+  "description": "Intermediate · starts from blintz. Level: intermediate. Paper: one square. A 20 cm square gives a box about 7 cm across. Fold a lid from a square a few millimeters larger.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Masu Box",
+      "subtitle": "Level: intermediate. Paper: one square. A 20 cm square gives a box about 7 cm across. Fold a lid from a square a few millimeters larger.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "White side up. Crease both diagonals. Fold all four corners to the center (a blintz).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Fold the top and bottom edges to the center line, crease, and unfold.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Fold the left and right edges to the center line, crease, and unfold.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4",
+      "layout": "text",
+      "title": "Step 4",
+      "body": "Unfold the left and right corner flaps (the triangles from step 1), leaving the top and bottom ones folded in.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Fold the top and bottom edges back in to the center along the step 2 creases, then lift them so they stand up straight. These are the two long walls.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-6-left-end",
+      "layout": "text",
+      "title": "Step 6 · Left end",
+      "body": "Push the left end's side corners inward along the existing diagonal creases. The end rises into a third wall, and the left corner point now sticks up above it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-7",
+      "layout": "text",
+      "title": "Step 7",
+      "body": "Fold that point over the wall and down into the bottom of the box, so it reaches the center.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-8",
+      "layout": "text",
+      "title": "Step 8",
+      "body": "Repeat steps 6 and 7 on the right end.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-9",
+      "layout": "text",
+      "title": "Step 9",
+      "body": "Sharpen the edges of the walls with your fingers.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

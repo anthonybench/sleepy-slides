@@ -1,0 +1,113 @@
+{
+  "id": "origami-swan",
+  "title": "Origami: Swan",
+  "description": "Beginner · starts from kite base. Level: beginner. Paper: one square. White kami makes a classic white swan.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Swan",
+      "subtitle": "Level: beginner. Paper: one square. White kami makes a classic white swan.",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-1",
+      "layout": "text",
+      "title": "Step 1",
+      "body": "Make a kite base (see the Origami: Folding Basics deck), colored side out, long point at the bottom.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-2",
+      "layout": "text",
+      "title": "Step 2",
+      "body": "Turn over. Fold the two long lower edges to the center line again. The bottom point is now very narrow.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-3",
+      "layout": "text",
+      "title": "Step 3",
+      "body": "Fold that narrow bottom point up so its tip meets the top (blunt) point.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-4-head",
+      "layout": "text",
+      "title": "Step 4 · Head",
+      "body": "Fold the tip back down about a third of its length.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5",
+      "layout": "text",
+      "title": "Step 5",
+      "body": "Fold the whole model in half along the vertical center line, folding the sides behind (mountain), so the neck stays on the outside.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-6-neck",
+      "layout": "text",
+      "title": "Step 6 · Neck",
+      "body": "Hold the body. Pull the neck up and away from the body until it stands up, and pinch the bottom of the neck flat to hold it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-7-head",
+      "layout": "text",
+      "title": "Step 7 · Head",
+      "body": "Pull the head out from the neck so it points forward, and pinch it flat.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-8",
+      "layout": "text",
+      "title": "Step 8",
+      "body": "Spread the body a little so it stands.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}

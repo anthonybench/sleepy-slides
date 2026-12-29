@@ -1,0 +1,623 @@
+{
+  "id": "origami-folding-basics",
+  "title": "Origami: Folding Basics",
+  "description": "Start here: the folds and bases every origami deck uses, and what paper to buy.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "modifiedAt": "2026-12-29T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "none",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": false,
+    "speak": false,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "start",
+      "layout": "title",
+      "title": "Folding Basics",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-words",
+      "layout": "title",
+      "title": "Words",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "colored-side-white-side",
+      "layout": "text",
+      "title": "Colored side / white side",
+      "body": "Kami is colored on one side. Each model says which side faces down when you start.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "valley-fold",
+      "layout": "text",
+      "title": "Valley fold",
+      "body": "Fold toward you. The crease sinks like a valley. This is the default \"fold\".",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-00-valley-fold",
+      "layout": "image",
+      "title": "Valley fold",
+      "image": "00_valley_fold.png",
+      "caption": "Valley fold: the diagram symbol (dashed line, arrow) and the paper before and after folding\n\nImage: Sarnitskiy Grigory (Yrogirg), Public domain, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Origami_symbol_valley_fold.svg"
+    },
+    {
+      "id": "mountain-fold",
+      "layout": "text",
+      "title": "Mountain fold",
+      "body": "Fold away from you. The crease rises like a ridge. Same as turning the paper over, valley folding, and turning it back.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-00-mountain-fold",
+      "layout": "image",
+      "title": "Mountain fold",
+      "image": "00_mountain_fold.png",
+      "caption": "Mountain fold: the diagram symbol (dash-dot line, hollow arrow) and the paper before and after folding\n\nImage: Sarnitskiy Grigory (Yrogirg), Public domain, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Orisymbol_mountain_fold.svg"
+    },
+    {
+      "id": "crease-or-fold-and-unfold",
+      "layout": "text",
+      "title": "",
+      "body": "Crease (or \"fold and unfold\"): make the fold, press it sharp, then open it again. The crease is a guide for later.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "turn-over",
+      "layout": "text",
+      "title": "Turn over",
+      "body": "Flip the paper like a pancake, left to right.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "rotate",
+      "layout": "text",
+      "title": "Rotate",
+      "body": "Spin it flat on the table without flipping.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "book-fold",
+      "layout": "text",
+      "title": "Book fold",
+      "body": "Fold in half edge to edge, into a rectangle.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "diagonal-fold",
+      "layout": "text",
+      "title": "Diagonal fold",
+      "body": "Fold in half corner to corner, into a triangle.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "squash-fold",
+      "layout": "text",
+      "title": "Squash fold",
+      "body": "Lift a flap so it stands up, open its pocket, and press it flat so it spreads evenly on both sides of its old center line.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-00-squash-fold",
+      "layout": "image",
+      "title": "Squash fold",
+      "image": "00_squash_fold.png",
+      "caption": "Squash fold in three steps: lift the flap, open its pocket, and press it flat into a square\n\nImage: CellarDoor85 (Robert Aehnelt), CC BY-SA 3.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Origami_EssFolds_Squash.svg"
+    },
+    {
+      "id": "inside-reverse-fold",
+      "layout": "text",
+      "title": "Inside reverse fold",
+      "body": "Crease a point first (valley, then mountain, so it bends both ways). Open the layers slightly and push the point up between them along the crease, then flatten. Used for necks, heads and tails.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-00-inside-reverse-fold",
+      "layout": "image",
+      "title": "Inside reverse fold",
+      "image": "00_inside_reverse_fold.png",
+      "caption": "Inside reverse fold: the diagram symbol, then a point pushed in between its layers along the crease\n\nImage: Sarnitskiy Grigory (Yrogirg), Public domain, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Orisymbol_inside_reverse_fold.svg"
+    },
+    {
+      "id": "petal-fold",
+      "layout": "text",
+      "title": "Petal fold",
+      "body": "A fold that lifts one layer upward while its two side edges swing in to the center. It is described step by step under the bird base below.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-00-petal-fold",
+      "layout": "image",
+      "title": "Petal fold",
+      "image": "00_petal_fold.png",
+      "caption": "Petal fold in three steps on a preliminary base: lift the bottom corner of the front layer, the sides swing in, and it flattens into a long diamond\n\nImage: CellarDoor85 (Robert Aehnelt), CC BY-SA 3.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Origami_EssFolds_Petal.svg"
+    },
+    {
+      "id": "pleat",
+      "layout": "text",
+      "title": "Pleat",
+      "body": "A valley fold and a mountain fold side by side, like a fan.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-tips",
+      "layout": "title",
+      "title": "Tips",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "fold-on-a-hard-table-line-the",
+      "layout": "text",
+      "title": "",
+      "body": "Fold on a hard table. Line the edges and corners up exactly before pressing the crease.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "press-from-the-middle-of-a-cre",
+      "layout": "text",
+      "title": "",
+      "body": "Press from the middle of a crease out to the ends, and run a fingernail along it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "small-errors-early-grow-large",
+      "layout": "text",
+      "title": "",
+      "body": "Small errors early grow large later. If a step doesn't line up, unfold it and redo it.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-bases",
+      "layout": "title",
+      "title": "Bases",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "many-models-start-from-one-of",
+      "layout": "text",
+      "title": "",
+      "body": "Many models start from one of these shapes.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-kite-base",
+      "layout": "title",
+      "title": "Kite base",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-00-kite-base",
+      "layout": "image",
+      "title": "",
+      "image": "00_kite_base.png",
+      "caption": "Kite base: the long kite shape with the two lower edges folded to the center crease\n\nImage: Fred the Oyster, CC BY-SA 4.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Base_du_cerf-volant.svg"
+    },
+    {
+      "id": "kite-base-1",
+      "layout": "text",
+      "title": "Kite base · 1",
+      "body": "White side up, turn the square so a corner points at you (a diamond).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "kite-base-2",
+      "layout": "text",
+      "title": "Kite base · 2",
+      "body": "Crease the vertical diagonal (bottom corner to top corner).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "kite-base-3",
+      "layout": "text",
+      "title": "Kite base · 3",
+      "body": "Fold the lower-left edge to the center crease. Do the same with the lower-right edge. It now looks like a kite, with the long point at the bottom.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-blintz",
+      "layout": "title",
+      "title": "Blintz",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-00-blintz",
+      "layout": "image",
+      "title": "",
+      "image": "00_blintz.png",
+      "caption": "Blintz: all four corners folded to the center point\n\nImage: Fred the Oyster, CC BY-SA 4.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Blintz-fold.svg"
+    },
+    {
+      "id": "blintz-1",
+      "layout": "text",
+      "title": "Blintz · 1",
+      "body": "Crease both diagonals.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "blintz-2",
+      "layout": "text",
+      "title": "Blintz · 2",
+      "body": "Fold all four corners to the center point. You get a smaller square.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-preliminary-base-also-called-square-base",
+      "layout": "title",
+      "title": "Preliminary base (also called square base)",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-00-preliminary-base",
+      "layout": "image",
+      "title": "",
+      "image": "00_preliminary_base.png",
+      "caption": "Preliminary base, opened slightly to show its four flaps\n\nImage: Heron2, Public domain, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Preliminary-fold.svg"
+    },
+    {
+      "id": "preliminary-base-also-called-square-base-1",
+      "layout": "text",
+      "title": "Preliminary base (also called square base) · 1",
+      "body": "Colored side up. Crease both diagonals as valley folds.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "preliminary-base-also-called-square-base-2",
+      "layout": "text",
+      "title": "Preliminary base (also called square base) · 2",
+      "body": "Turn over (white side up). Crease both book folds (edge to edge, both ways).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "preliminary-base-also-called-square-base-3",
+      "layout": "text",
+      "title": "Preliminary base (also called square base) · 3",
+      "body": "Hold the paper by two opposite corners and push them together. The paper collapses along the creases into a small square, four flaps deep, with the open end pointing at you.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-waterbomb-base",
+      "layout": "title",
+      "title": "Waterbomb base",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-00-waterbomb-base-steps",
+      "layout": "image",
+      "title": "",
+      "image": "00_waterbomb_base_steps.png",
+      "caption": "Waterbomb base: book fold, turn over, crease both diagonals, collapse into a triangle\n\nImage: Ftiercel, Public domain, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Origami_waterbomb_base.svg"
+    },
+    {
+      "id": "the-reverse-of-the-preliminary",
+      "layout": "text",
+      "title": "",
+      "body": "The reverse of the preliminary base.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "waterbomb-base-1",
+      "layout": "text",
+      "title": "Waterbomb base · 1",
+      "body": "White side up. Crease both diagonals as valley folds.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "waterbomb-base-2",
+      "layout": "text",
+      "title": "Waterbomb base · 2",
+      "body": "Turn over (colored side up). Crease both book folds.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "waterbomb-base-3",
+      "layout": "text",
+      "title": "Waterbomb base · 3",
+      "body": "Turn back over. Push the middle of the left and right edges in toward each other. The paper collapses into a triangle, point up, with two flaps on each side.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-bird-base",
+      "layout": "title",
+      "title": "Bird base",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "img-00-bird-base",
+      "layout": "image",
+      "title": "",
+      "image": "00_bird_base.png",
+      "caption": "Bird base, slightly opened: a long diamond with two split legs at the bottom\n\nImage: Fred the Oyster, CC BY-SA 4.0, via Wikimedia Commons.",
+      "duration": null,
+      "notes": "Image source: https://commons.wikimedia.org/wiki/File:Bird_base.svg"
+    },
+    {
+      "id": "bird-base-1",
+      "layout": "text",
+      "title": "Bird base · 1",
+      "body": "Make a preliminary base, open end toward you.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "bird-base-2",
+      "layout": "text",
+      "title": "Bird base · 2",
+      "body": "Fold the lower-left and lower-right edges of the front layer to the center line (a kite).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "bird-base-3",
+      "layout": "text",
+      "title": "Bird base · 3",
+      "body": "Fold the top triangle down over those flaps. Crease hard.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "bird-base-4",
+      "layout": "text",
+      "title": "Bird base · 4",
+      "body": "Unfold steps 2 and 3. You have three creases on the front.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "step-5-petal-fold",
+      "layout": "text",
+      "title": "Step 5 · Petal fold",
+      "body": "Lift the bottom corner of the front layer and swing it up along the horizontal crease from step 3. As it rises, the two sides fold in along the step 2 creases and meet in the middle. Flatten. You have a long diamond.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "bird-base-6",
+      "layout": "text",
+      "title": "Bird base · 6",
+      "body": "Turn over and repeat steps 2 to 5 on the back.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "the-result-is-a-long-diamond-w",
+      "layout": "text",
+      "title": "",
+      "body": "The result is a long diamond with two \"legs\" at the bottom that split apart.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-frog-base",
+      "layout": "title",
+      "title": "Frog base",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "frog-base-1",
+      "layout": "text",
+      "title": "Frog base · 1",
+      "body": "Make a preliminary base.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "frog-base-2",
+      "layout": "text",
+      "title": "Frog base · 2",
+      "body": "Lift one flap so it stands straight up. Squash fold it into a small diamond. Do this to all four flaps (turn the model over and swing flaps across as needed).",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "frog-base-3",
+      "layout": "text",
+      "title": "Frog base · 3",
+      "body": "Petal fold each of the four diamonds, as in step 5 of the bird base.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "section-windmill-base",
+      "layout": "title",
+      "title": "Windmill base",
+      "subtitle": "",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "see-the-origami-pinwheel-deck",
+      "layout": "text",
+      "title": "",
+      "body": "See the Origami: Pinwheel deck.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "paper",
+      "layout": "text",
+      "title": "Paper",
+      "body": "Kami (thin origami paper, colored on one side) at 15 cm (6 in) suits everything here.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "paper-2",
+      "layout": "text",
+      "title": "Paper",
+      "body": "Printer paper works: fold one corner down to the opposite edge and cut off the leftover strip to get a square.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    },
+    {
+      "id": "paper-3",
+      "layout": "text",
+      "title": "Paper",
+      "body": "Use 25 cm (10 in) or larger for your first crane, lily or sonobe cube. Bigger is easier.",
+      "size": "lg",
+      "align": "start",
+      "duration": null,
+      "notes": ""
+    }
+  ]
+}
