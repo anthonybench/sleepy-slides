@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="480" height="360">
+<line x1="12" y1="161" x2="228" y2="161" stroke="#8a8fa8" stroke-linecap="round" fill="none" stroke-width="3" opacity=".55"/>
+<g opacity="0.22" stroke="#8f7fe0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  
+  
+  <line x1="140" y1="86" x2="100" y2="100"/>
+  <line x1="140" y1="86" x2="156" y2="80" stroke-width="6"/>
+  <circle cx="156" cy="80" r="11" fill="#8f7fe0" stroke="none"/>
+  <polyline points="100,100 118,128 112,158" opacity="1"/>
+  <polyline points="140,86 130,110 116,126" opacity="1"/>
+</g>
+<g opacity="1" stroke="#8f7fe0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <polyline points="118,54 138,60 160,64" opacity="0.5"/>
+  <polyline points="116,102 114,130 112,158" opacity="0.5"/>
+  <line x1="118" y1="54" x2="116" y2="102"/>
+  <line x1="118" y1="54" x2="118" y2="34" stroke-width="6"/>
+  <circle cx="118" cy="34" r="11" fill="#8f7fe0" stroke="none"/>
+  <polyline points="116,102 120,130 121,158" opacity="1"/>
+  <polyline points="118,54 140,58 162,62" opacity="1"/>
+</g>
+<g opacity="1">
+  <path d="M160,71 Q159,59 166,59 Q173,59 172,71" fill="none" stroke="#7a7f99" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="166" cy="77" r="9" fill="#7a7f99"/>
+</g>
+</svg>

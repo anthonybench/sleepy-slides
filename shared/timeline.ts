@@ -17,6 +17,8 @@ export type Step =
       /** What comes after the rest, for the "next up" preview. */
       next: Card;
       nextSide: Side;
+      /** The one-time "Get ready" before the first card; a looping deck skips it on repeats. */
+      leadIn?: true;
     };
 
 export function buildTimeline(cards: Card[], s: DeckSettings): Step[] {
@@ -28,6 +30,7 @@ export function buildTimeline(cards: Card[], s: DeckSettings): Step[] {
     steps.push({
       kind: 'rest',
       label: 'Get ready',
+      leadIn: true,
       round: 1,
       duration: s.leadInSeconds,
       next: firstCard,

@@ -1,0 +1,101 @@
+{
+  "id": "kettlebell-arms-shoulders",
+  "title": "Kettlebell Arms & Shoulders",
+  "description": "Three rounds, 30 s on and 15 s off, about 12 minutes. Uses the light bells: halos, curls, raises, presses and rows.",
+  "cover": "kb-lateral-raise.svg",
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 3,
+    "restSeconds": 15,
+    "roundRestSeconds": 45,
+    "switchSeconds": 5,
+    "leadInSeconds": 10,
+    "defaultDuration": 30,
+    "beeps": true,
+    "speak": true,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "kb-halo",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Halo",
+      "image": "kb-halo.svg",
+      "cues": [
+        "Hold one bell upside down by the horns",
+        "Circle it slowly around your head",
+        "Ribs down, don’t arch the back",
+        "Switch direction halfway"
+      ],
+      "sides": false,
+      "reps": "One 10"
+    },
+    {
+      "id": "kb-curl",
+      "duration": 30,
+      "notes": "Pair of 15s if 12 reps feel easy.",
+      "layout": "exercise",
+      "title": "Biceps Curl",
+      "image": "kb-curl.svg",
+      "cues": [
+        "Elbows pinned at your sides",
+        "Curl both bells up, palms facing up",
+        "Lower slowly, all the way down"
+      ],
+      "sides": false,
+      "reps": "Pair of 10s"
+    },
+    {
+      "id": "kb-lateral-raise",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Lateral Raise",
+      "image": "kb-lateral-raise.svg",
+      "cues": [
+        "Bells at your sides, slight bend in the elbows",
+        "Raise out to shoulder height, no higher",
+        "Lead with the elbows; lower slowly"
+      ],
+      "sides": false,
+      "reps": "Pair of 5s"
+    },
+    {
+      "id": "kb-press",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Overhead Press",
+      "image": "kb-press.svg",
+      "cues": [
+        "Start with the bells racked at your shoulders",
+        "Press straight up, biceps by the ears",
+        "Lower back to the rack under control"
+      ],
+      "sides": false,
+      "reps": "Pair of 10s"
+    },
+    {
+      "id": "kb-row",
+      "duration": 30,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Bent-Over Row",
+      "image": "kb-row.svg",
+      "cues": [
+        "Hinge forward, back flat, knees soft",
+        "Pull both bells to your lower ribs",
+        "Squeeze the shoulder blades, lower slowly"
+      ],
+      "sides": false,
+      "reps": "Pair of 15s"
+    }
+  ]
+}

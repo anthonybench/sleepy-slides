@@ -1,0 +1,49 @@
+{
+  "id": "four-seven-eight-breathing",
+  "title": "4-7-8 Breathing",
+  "description": "In for 4, hold for 7, out for 8. The long exhale slows everything down; a few rounds before sleep. Repeats until you stop it.",
+  "cover": null,
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": true,
+    "transition": "fade",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 3,
+    "defaultDuration": 4,
+    "beeps": false,
+    "speak": true,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "in",
+      "duration": 4,
+      "notes": "",
+      "layout": "title",
+      "title": "Breathe in",
+      "subtitle": "quietly, through your nose"
+    },
+    {
+      "id": "hold",
+      "duration": 7,
+      "notes": "",
+      "layout": "title",
+      "title": "Hold",
+      "subtitle": ""
+    },
+    {
+      "id": "out",
+      "duration": 8,
+      "notes": "",
+      "layout": "title",
+      "title": "Breathe out",
+      "subtitle": "all the way, through your mouth"
+    }
+  ]
+}

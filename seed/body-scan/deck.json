@@ -1,0 +1,113 @@
+{
+  "id": "body-scan",
+  "title": "Body Scan",
+  "description": "About nine minutes, lying down or sitting. Move your attention slowly from your feet to your head, noticing without changing anything.",
+  "cover": null,
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "fade",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 3,
+    "defaultDuration": 45,
+    "beeps": false,
+    "speak": true,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "settle",
+      "duration": 60,
+      "notes": "If your mind wanders, that’s normal. Just come back to the part of the body you were on.",
+      "layout": "title",
+      "title": "Settle in",
+      "subtitle": "Close your eyes. Let the floor or the chair take your weight."
+    },
+    {
+      "id": "breath",
+      "duration": 60,
+      "notes": "",
+      "layout": "title",
+      "title": "Notice your breath",
+      "subtitle": "Don’t change it. Just feel it come and go."
+    },
+    {
+      "id": "feet",
+      "duration": 45,
+      "notes": "",
+      "layout": "title",
+      "title": "Feet",
+      "subtitle": "Toes, soles, heels. Warmth, pressure, tingling, or nothing at all."
+    },
+    {
+      "id": "legs",
+      "duration": 45,
+      "notes": "",
+      "layout": "title",
+      "title": "Legs",
+      "subtitle": "Calves, knees, thighs. Let them get heavy."
+    },
+    {
+      "id": "hips",
+      "duration": 45,
+      "notes": "",
+      "layout": "title",
+      "title": "Hips and lower back",
+      "subtitle": "Notice where you touch the surface beneath you."
+    },
+    {
+      "id": "belly",
+      "duration": 45,
+      "notes": "",
+      "layout": "title",
+      "title": "Belly and chest",
+      "subtitle": "Rising and falling with each breath."
+    },
+    {
+      "id": "hands",
+      "duration": 45,
+      "notes": "",
+      "layout": "title",
+      "title": "Hands and arms",
+      "subtitle": "Fingers, palms, wrists, elbows. Let them go loose."
+    },
+    {
+      "id": "shoulders",
+      "duration": 45,
+      "notes": "",
+      "layout": "title",
+      "title": "Shoulders and neck",
+      "subtitle": "Let your shoulders drop away from your ears."
+    },
+    {
+      "id": "face",
+      "duration": 45,
+      "notes": "",
+      "layout": "title",
+      "title": "Face",
+      "subtitle": "Unclench your jaw. Soften the eyes and forehead."
+    },
+    {
+      "id": "whole",
+      "duration": 60,
+      "notes": "",
+      "layout": "title",
+      "title": "The whole body",
+      "subtitle": "Feel it all at once, breathing."
+    },
+    {
+      "id": "back",
+      "duration": 30,
+      "notes": "",
+      "layout": "title",
+      "title": "Come back",
+      "subtitle": "Wiggle your fingers and toes. Open your eyes when you’re ready."
+    }
+  ]
+}

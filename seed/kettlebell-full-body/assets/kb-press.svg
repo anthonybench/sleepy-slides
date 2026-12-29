@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="480" height="360">
+<line x1="12" y1="161" x2="228" y2="161" stroke="#8a8fa8" stroke-linecap="round" fill="none" stroke-width="3" opacity=".55"/>
+<g opacity="0.22" stroke="#8f7fe0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  
+  
+  <line x1="120" y1="54" x2="120" y2="102"/>
+  <line x1="120" y1="54" x2="120" y2="34" stroke-width="6"/>
+  <circle cx="120" cy="34" r="11" fill="#8f7fe0" stroke="none"/>
+  <polyline points="120,102 122,130 123,158" opacity="1"/>
+  <polyline points="120,54 126,78 136,60" opacity="1"/>
+</g>
+<g opacity="0.5">
+  <path d="M135,19 Q134,7 141,7 Q148,7 147,19" fill="none" stroke="#7a7f99" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="141" cy="25" r="9" fill="#7a7f99"/>
+</g>
+<g opacity="1" stroke="#8f7fe0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <polyline points="120,54 131,36 129,16" opacity="0.5"/>
+  <polyline points="120,102 116,130 114,158" opacity="0.5"/>
+  <line x1="120" y1="54" x2="120" y2="102"/>
+  <line x1="120" y1="54" x2="120" y2="34" stroke-width="6"/>
+  <circle cx="120" cy="34" r="11" fill="#8f7fe0" stroke="none"/>
+  <polyline points="120,102 122,130 123,158" opacity="1"/>
+  <polyline points="120,54 134,36 132,16" opacity="1"/>
+</g>
+<g opacity="1">
+  <path d="M138,19 Q137,7 144,7 Q151,7 150,19" fill="none" stroke="#7a7f99" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="144" cy="25" r="9" fill="#7a7f99"/>
+</g>
+</svg>

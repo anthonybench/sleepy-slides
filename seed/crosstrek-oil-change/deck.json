@@ -1,0 +1,153 @@
+{
+  "id": "crosstrek-oil-change",
+  "title": "Crosstrek Oil Change",
+  "description": "2021 Crosstrek Sport (2.5 L): 0W-20 synthetic, new filter and drain-plug gasket. About 45 minutes in the driveway.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": true,
+    "speak": false,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "start",
+      "duration": null,
+      "notes": "Subaru’s schedule is 6,000 miles or 6 months; check your Warranty & Maintenance booklet.",
+      "layout": "title",
+      "title": "Crosstrek Oil Change",
+      "subtitle": "2021 Crosstrek Sport · 2.5 L boxer (FB25)"
+    },
+    {
+      "id": "parts",
+      "duration": null,
+      "notes": "Confirm the filter number against your VIN at the parts counter.",
+      "layout": "text",
+      "title": "What you need",
+      "body": "• 5 qt of 0W-20 full synthetic (API SP / ILSAC GF-6)\n• Oil filter: Subaru 15208AA160 (now superseded by 15208AA21A)\n• Drain plug gasket: 803916010 (one-time use)\n• 14 or 17 mm wrench (black original plug is 14 mm, plated replacement 17 mm)\n• Filter wrench, drain pan, funnel, torque wrench, gloves, ramps or jack stands",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "warm",
+      "duration": null,
+      "notes": "Warm, not hot: the oil and exhaust can burn you.",
+      "layout": "text",
+      "title": "1 · Warm it up",
+      "body": "Drive for 5 minutes or idle for a few, so the oil flows. Park on level ground, engine off, parking brake on.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "lift",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "2 · Get underneath",
+      "body": "Drive up on ramps or lift on the jack points and set jack stands. Never work under a car held only by a jack.\n\nOpen the access panel in the plastic undercover to reach the drain plug and the filter.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "fill-cap",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "3 · Open the fill cap",
+      "body": "Pop the hood and take off the oil fill cap. Lets the oil drain faster, and reminds you the engine is empty.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "drain",
+      "duration": 300,
+      "notes": "Check the old gasket came off with the plug, not stuck to the pan.",
+      "layout": "text",
+      "title": "4 · Drain the oil",
+      "body": "Pan under the drain plug. Loosen it, finish by hand pushing inward, then pull it away quickly.\n\nLet it drain until it’s just dripping.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "plug",
+      "duration": null,
+      "notes": "Spec from Subaru bulletin 02-189-22. Stripped pans come from overtightening.",
+      "layout": "text",
+      "title": "5 · Drain plug back in",
+      "body": "New gasket 803916010 on the plug. Thread it in by hand, then torque to 30.8 ft-lb (41.7 N·m).",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "filter-off",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "6 · Old filter off",
+      "body": "Move the pan under the filter. Unscrew it with the filter wrench; it will dribble oil. Make sure the old rubber gasket came off with it.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "filter-on",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "7 · New filter on",
+      "body": "Wipe the mounting face clean. Smear fresh oil on the new filter’s gasket.\n\nSpin it on by hand until the gasket touches, then ¾ turn more by hand. No tools.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "fill",
+      "duration": null,
+      "notes": "Spec sites list about 4.4 qt with the filter for the 2.5 L; the owner’s manual is the final word.",
+      "layout": "text",
+      "title": "8 · Fill",
+      "body": "Close the undercover panel, lower the car to level ground.\n\nPour in 4 quarts, then wait a minute and check the dipstick.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "top-up",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "9 · Top up to the mark",
+      "body": "Add a little at a time until the dipstick reads at the upper (F) mark. Don’t overfill. Fill cap back on.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "run",
+      "duration": 60,
+      "notes": "",
+      "layout": "text",
+      "title": "10 · Run and check",
+      "body": "Start the engine. The oil light should go out within a few seconds.\n\nLet it idle while you look underneath for drips at the plug and filter.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "final",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "11 · Final check",
+      "body": "Engine off, wait 5 minutes, check the dipstick again and top up if needed.\n\nReset the maintenance reminder if yours shows one. Take the old oil and filter to a recycler.",
+      "size": "lg",
+      "align": "start"
+    }
+  ]
+}

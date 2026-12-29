@@ -1,0 +1,113 @@
+{
+  "id": "generator-oil-change",
+  "title": "Predator 13000: Oil Change",
+  "description": "Predator 13000 tri-fuel (458 cc): drain and refill with 1.3 qt of 10W-30. Also part of putting it away for storage.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": true,
+    "speak": false,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "start",
+      "duration": null,
+      "notes": "Check the oil before every use. The change interval is in the maintenance table on page 28 of the manual.",
+      "layout": "title",
+      "title": "Generator Oil Change",
+      "subtitle": "Predator 13000 tri-fuel · 458 cc"
+    },
+    {
+      "id": "parts",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "What you need",
+      "body": "• 1.5 qt of SAE 10W-30 (5W-30 when it’s cold out); capacity is 1.3 qt / 1.2 L\n• Drain pan, wrench for the drain plug, funnel, rags",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "safe",
+      "duration": null,
+      "notes": "The manual says to wait for the engine to cool: hot oil burns.",
+      "layout": "text",
+      "title": "1 · Make it safe",
+      "body": "Engine / Battery switch to STOP. Let it cool until it’s warm, not hot.\n\nClose the gasoline fuel valve and pull the spark plug cap.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "access",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "2 · Open it up",
+      "body": "On level ground, open the oil drain door and the access panel. Center the drain pan under the oil drain plug.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "drain",
+      "duration": 300,
+      "notes": "",
+      "layout": "text",
+      "title": "3 · Drain",
+      "body": "Remove the oil drain plug. Tilt the generator slightly toward the drain so it empties completely.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "plug",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "4 · Plug back in",
+      "body": "Tilt the generator, reinstall the drain plug, then set it back down level.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "fill",
+      "duration": null,
+      "notes": "Keep it level while filling, or you’ll overfill.",
+      "layout": "text",
+      "title": "5 · Fill",
+      "body": "Clean around the oil fill cap / dipstick and unscrew it. Add about 1 qt of 10W-30, then check.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "check",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "6 · Check the level",
+      "body": "Insert the dipstick without threading it in, then pull it out. Full is oil right up to the edge of the fill hole. Add a little at a time until it is.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "finish",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "7 · Finish",
+      "body": "Thread the cap / dipstick back in. Close the access panel and the oil drain door. Reconnect the spark plug cap.\n\nRecycle the old oil.",
+      "size": "lg",
+      "align": "start"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "chipper-oil-change",
+  "title": "BBC62 Chipper: Oil Change",
+  "description": "BigBear BBC62 with the Rato R740 V-twin: drain and refill with 1.6 L of 10W-30. First change at 20 hours, then every 6 months or 250 hours.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": true,
+    "speak": false,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "start",
+      "duration": null,
+      "notes": "Interval: first change after 20 hours of break-in, then every 6 months or 250 hours. Check the level before every use.",
+      "layout": "title",
+      "title": "Chipper Oil Change",
+      "subtitle": "BigBear BBC62 · Rato R740 V-twin"
+    },
+    {
+      "id": "parts",
+      "duration": null,
+      "notes": "The chipper’s assembly manual says 2.4 L. That’s a misprint: the engine holds 1.6 L.",
+      "layout": "text",
+      "title": "What you need",
+      "body": "• 2 qt of SAE 10W-30, API SJ or newer (capacity is 1.6 L ≈ 1.7 qt)\n• Drain pan, wrench for the drain plug, funnel, rags\n• A new drain plug washer if the old one is crushed",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "warm",
+      "duration": 180,
+      "notes": "",
+      "layout": "text",
+      "title": "1 · Warm it up",
+      "body": "Run the engine for a few minutes with nothing in the hopper. Warm oil drains faster and carries more of the dirt out.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "safe",
+      "duration": null,
+      "notes": "The rotor coasts for a long time. Never reach toward it until it’s still.",
+      "layout": "text",
+      "title": "2 · Make it safe",
+      "body": "Engine off, key out. Wait until the rotor has completely stopped.\n\nDisconnect the battery’s negative cable, and pull both spark plug caps.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "level",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "3 · Level and open",
+      "body": "Make sure the chipper sits level. Wipe around the dipstick, then pull it out.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "drain",
+      "duration": 300,
+      "notes": "",
+      "layout": "text",
+      "title": "4 · Drain",
+      "body": "Pan under the drain plug at the base of the engine. Remove the plug and its washer and let the oil drain completely.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "plug",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "5 · Plug back in",
+      "body": "Reinstall the drain plug with its washer and tighten it securely. Wipe up any spill.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "fill",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "6 · Fill",
+      "body": "Pour in about 1.4 L (1½ qt) of 10W-30, then check the dipstick.\n\nTo check: wipe it, rest it in the hole without screwing it in, pull it out and read it.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "top-up",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "7 · Top up",
+      "body": "Add a little at a time to the upper mark. Stop there: a buyer who filled to 2 L found it over-full.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "finish",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "8 · Finish",
+      "body": "Dipstick in and tight. Reconnect the spark plug caps and the battery.\n\nStart it, run a minute, stop, wait, and check the level and the drain plug for leaks.",
+      "size": "lg",
+      "align": "start"
+    }
+  ]
+}

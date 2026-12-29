@@ -1,0 +1,81 @@
+{
+  "id": "grounding-54321",
+  "title": "5-4-3-2-1 Grounding",
+  "description": "A three-minute reset for an anxious or racing mind: name what your senses notice, counting down from five.",
+  "cover": null,
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "fade",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 3,
+    "defaultDuration": 45,
+    "beeps": false,
+    "speak": true,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "pause",
+      "duration": 15,
+      "notes": "",
+      "layout": "title",
+      "title": "Pause",
+      "subtitle": "Feet on the floor. One slow breath."
+    },
+    {
+      "id": "see",
+      "duration": 40,
+      "notes": "",
+      "layout": "title",
+      "title": "5 things you can see",
+      "subtitle": "Look around. Name them, out loud or in your head."
+    },
+    {
+      "id": "feel",
+      "duration": 35,
+      "notes": "",
+      "layout": "title",
+      "title": "4 things you can feel",
+      "subtitle": "Your clothes, the chair, the air on your skin."
+    },
+    {
+      "id": "hear",
+      "duration": 30,
+      "notes": "",
+      "layout": "title",
+      "title": "3 things you can hear",
+      "subtitle": "Near and far."
+    },
+    {
+      "id": "smell",
+      "duration": 25,
+      "notes": "",
+      "layout": "title",
+      "title": "2 things you can smell",
+      "subtitle": "Or two smells you like."
+    },
+    {
+      "id": "taste",
+      "duration": 20,
+      "notes": "",
+      "layout": "title",
+      "title": "1 thing you can taste",
+      "subtitle": "Or one thing you’re grateful for."
+    },
+    {
+      "id": "breathe",
+      "duration": 15,
+      "notes": "",
+      "layout": "title",
+      "title": "One more breath",
+      "subtitle": "You’re here."
+    }
+  ]
+}

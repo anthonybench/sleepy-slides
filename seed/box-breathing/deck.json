@@ -1,7 +1,7 @@
 {
   "id": "box-breathing",
   "title": "Box Breathing",
-  "description": "Four counts in, hold, out, hold. Loops until you stop it. Good for winding down or settling nerves before a speech.",
+  "description": "Four counts in, hold, out, hold, repeating on an even beat until you stop it. Good for winding down or settling nerves before a speech.",
   "cover": null,
   "category": "exercise",
   "createdAt": "2026-12-27T00:00:00.000Z",
@@ -14,7 +14,7 @@
     "restSeconds": 0,
     "roundRestSeconds": 0,
     "switchSeconds": 5,
-    "leadInSeconds": 5,
+    "leadInSeconds": 3,
     "defaultDuration": 4,
     "beeps": false,
     "speak": true,

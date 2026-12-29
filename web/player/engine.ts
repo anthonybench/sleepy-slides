@@ -19,7 +19,10 @@ export interface EngineEvents {
  *   idle ──start──▶ running ⇄ paused
  *                      │ timer hits 0 (autoplay) or next
  *                      ▼
- *                 next step … ──past the end──▶ finished (or step 0 if loop)
+ *                 next step … ──past the end──▶ finished (or loopStart if loop)
+ *
+ * A loop wraps to the first step after the lead-in, and a timer's overshoot is
+ * carried into the next step, so a looping deck (box breathing) stays evenly spaced.
  *
  * A step with duration null waits for the user. With autoplay off, a timed
  * step counts down, cues, and holds at 0:00 until the user advances.
@@ -38,6 +41,12 @@ export class Engine {
     private ev: EngineEvents = {},
   ) {
     this.load(0);
+  }
+
+  /** Where a loop starts over: past the one-time lead-in. */
+  get loopStart(): number {
+    const s = this.steps[0];
+    return s?.kind === 'rest' && s.leadIn && this.steps.length > 1 ? 1 : 0;
   }
 
   get step(): Step | undefined {
@@ -76,7 +85,7 @@ export class Engine {
     if (this.index + 1 < this.steps.length) {
       this.enter(this.index + 1, auto, 'fwd');
     } else if (this.opts.loop) {
-      this.enter(0, auto, 'fwd');
+      this.enter(this.loopStart, auto, 'fwd');
     } else {
       this.status = 'finished';
       this.ev.finish?.();
@@ -115,9 +124,15 @@ export class Engine {
     this.remaining -= dt;
     for (const n of [3, 2, 1]) if (before > n && this.remaining <= n) this.ev.countdown?.(n);
     if (this.remaining <= 0) {
+      const over = -this.remaining;
       this.remaining = 0;
-      if (this.opts.autoplay) this.next(true);
-      else this.ev.timeUp?.();
+      if (this.opts.autoplay) {
+        this.next(true);
+        // Keep the beat: the frame that ran past zero counts toward the next step.
+        if (this.status === 'running' && this.remaining !== null && this.remaining > 0) {
+          this.remaining = Math.max(0.001, this.remaining - over);
+        }
+      } else this.ev.timeUp?.();
     }
   }
 

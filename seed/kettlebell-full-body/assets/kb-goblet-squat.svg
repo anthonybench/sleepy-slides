@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="480" height="360">
+<line x1="12" y1="161" x2="228" y2="161" stroke="#8a8fa8" stroke-linecap="round" fill="none" stroke-width="3" opacity=".55"/>
+
+<g opacity="1" stroke="#8f7fe0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <polyline points="124,74 137,96 140,82" opacity="0.5"/>
+  <polyline points="104,118 142,124 120,158" opacity="0.5"/>
+  <line x1="124" y1="74" x2="104" y2="118"/>
+  <line x1="124" y1="74" x2="132" y2="56" stroke-width="6"/>
+  <circle cx="132" cy="56" r="11" fill="#8f7fe0" stroke="none"/>
+  <polyline points="104,118 146,122 126,158" opacity="1"/>
+  <polyline points="124,74 140,98 143,82" opacity="1"/>
+</g>
+<g opacity="1">
+  <path d="M142,87 Q141,75 148,75 Q155,75 154,87" fill="none" stroke="#7a7f99" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="148" cy="93" r="9" fill="#7a7f99"/>
+</g>
+</svg>

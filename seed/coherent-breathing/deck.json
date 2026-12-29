@@ -1,0 +1,41 @@
+{
+  "id": "coherent-breathing",
+  "title": "Coherent Breathing",
+  "description": "Five seconds in, five out: six slow breaths a minute, no holds. Easy to keep up for 5–10 minutes. Repeats until you stop it.",
+  "cover": null,
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": true,
+    "transition": "fade",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 3,
+    "defaultDuration": 4,
+    "beeps": false,
+    "speak": true,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "in",
+      "duration": 5,
+      "notes": "",
+      "layout": "title",
+      "title": "Breathe in",
+      "subtitle": "slow and smooth, into the belly"
+    },
+    {
+      "id": "out",
+      "duration": 5,
+      "notes": "",
+      "layout": "title",
+      "title": "Breathe out",
+      "subtitle": "just as slow"
+    }
+  ]
+}

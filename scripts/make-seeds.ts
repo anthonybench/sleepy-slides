@@ -13,8 +13,8 @@ const NOW = '2026-12-27T00:00:00.000Z';
 function ex(id: string, title: string, duration: number, cues: string[], extra: Partial<Extract<Card, { layout: 'exercise' }>> = {}): Card {
   return { id, layout: 'exercise', title, duration, image: `${id}.svg`, cues, sides: false, reps: '', notes: '', ...extra };
 }
-function title(id: string, t: string, subtitle: string, duration: number | null): Card {
-  return { id, layout: 'title', title: t, subtitle, duration, notes: '' };
+function title(id: string, t: string, subtitle: string, duration: number | null, notes = ''): Card {
+  return { id, layout: 'title', title: t, subtitle, duration, notes };
 }
 function txt(id: string, t: string, body: string, notes = ''): Card {
   return { id, layout: 'text', title: t, body, size: 'lg', align: 'start', duration: null, notes };
@@ -104,32 +104,7 @@ write({
   ],
 });
 
-// ------------------------------------------------------------------ Toast (teleprompter example)
-write({
-  id: 'wedding-toast-example',
-  title: 'Wedding Toast (example)',
-  description: 'A teleprompter-style deck: big text cards you advance yourself. Duplicate it and write your own.',
-  cover: null,
-  category: 'speech',
-  settings: DeckSettings.parse({
-    autoplay: false,
-    transition: 'slide',
-    defaultDuration: null,
-    beeps: false,
-    speak: false,
-    showNotes: true,
-  }),
-  cards: [
-    title('open', 'To Sam & Alex', 'Tap → or press Space to advance', null),
-    txt('hello', '', "Good evening, everyone.\n\nFor those who don't know me, I'm Jordan, and I've had the privilege of being Sam's friend for almost twenty years.", 'Pause for the room to settle.'),
-    txt('story', '', 'The first time Sam mentioned Alex, we were halfway up a mountain, completely lost, and Sam said — and I quote — "Alex would have brought a map."\n\nThat was the moment I knew.', 'Wait for the laugh.'),
-    txt('meaning', '', 'Alex, you bring the map. Sam, you bring the adventure.\n\nTogether you make a pretty great expedition.'),
-    txt('raise', '', 'So please, raise your glasses.\n\nTo Sam and Alex — may you always find your way, and each other.', 'Glass up on "raise".'),
-    title('cheers', 'Cheers! 🥂', '', null),
-  ],
-});
-
-// ------------------------------------------------------------------ Procedure (manual stops)
+// ------------------------------------------------------------------ Jump-start (manual procedure)
 write({
   id: 'jump-start-a-car',
   title: 'Jump-Start a Car',
@@ -157,13 +132,139 @@ function timed(id: string, t: string, body: string, duration: number | null, not
 
 // ================================================================== EXERCISE
 
+// ------------------------------------------------------------------ Breathing and meditation
+// Breathing decks loop on an even beat: the short "Get ready" plays once, then the cycle
+// repeats seamlessly (the engine skips the lead-in on each loop and carries timer overshoot).
+const BREATH = DeckSettings.parse({ autoplay: true, loop: true, transition: 'fade', leadInSeconds: 3, defaultDuration: 4, beeps: false, speak: true });
+const CALM = DeckSettings.parse({ autoplay: true, transition: 'fade', leadInSeconds: 3, defaultDuration: 45, beeps: false, speak: true, showNotes: true });
+
+write({
+  id: 'four-seven-eight-breathing',
+  title: '4-7-8 Breathing',
+  description: 'In for 4, hold for 7, out for 8. The long exhale slows everything down; a few rounds before sleep. Repeats until you stop it.',
+  cover: null,
+  category: 'exercise',
+  settings: BREATH,
+  cards: [
+    title('in', 'Breathe in', 'quietly, through your nose', 4),
+    title('hold', 'Hold', '', 7),
+    title('out', 'Breathe out', 'all the way, through your mouth', 8),
+  ],
+});
+
+write({
+  id: 'coherent-breathing',
+  title: 'Coherent Breathing',
+  description: 'Five seconds in, five out: six slow breaths a minute, no holds. Easy to keep up for 5–10 minutes. Repeats until you stop it.',
+  cover: null,
+  category: 'exercise',
+  settings: BREATH,
+  cards: [
+    title('in', 'Breathe in', 'slow and smooth, into the belly', 5),
+    title('out', 'Breathe out', 'just as slow', 5),
+  ],
+});
+
+write({
+  id: 'physiological-sigh',
+  title: 'Physiological Sigh',
+  description: 'A double inhale through the nose, then a long, slow exhale. The quickest way to take the edge off; a minute or two is plenty. Repeats until you stop it.',
+  cover: null,
+  category: 'exercise',
+  settings: BREATH,
+  cards: [
+    title('in', 'Breathe in', 'through your nose', 2),
+    title('top-up', 'In again', 'a short sip on top', 1),
+    title('out', 'Long breath out', 'slowly, through your mouth, until empty', 6),
+  ],
+});
+
+write({
+  id: 'body-scan',
+  title: 'Body Scan',
+  description: 'About nine minutes, lying down or sitting. Move your attention slowly from your feet to your head, noticing without changing anything.',
+  cover: null,
+  category: 'exercise',
+  settings: CALM,
+  cards: [
+    title('settle', 'Settle in', 'Close your eyes. Let the floor or the chair take your weight.', 60, 'If your mind wanders, that’s normal. Just come back to the part of the body you were on.'),
+    title('breath', 'Notice your breath', 'Don’t change it. Just feel it come and go.', 60),
+    title('feet', 'Feet', 'Toes, soles, heels. Warmth, pressure, tingling, or nothing at all.', 45),
+    title('legs', 'Legs', 'Calves, knees, thighs. Let them get heavy.', 45),
+    title('hips', 'Hips and lower back', 'Notice where you touch the surface beneath you.', 45),
+    title('belly', 'Belly and chest', 'Rising and falling with each breath.', 45),
+    title('hands', 'Hands and arms', 'Fingers, palms, wrists, elbows. Let them go loose.', 45),
+    title('shoulders', 'Shoulders and neck', 'Let your shoulders drop away from your ears.', 45),
+    title('face', 'Face', 'Unclench your jaw. Soften the eyes and forehead.', 45),
+    title('whole', 'The whole body', 'Feel it all at once, breathing.', 60),
+    title('back', 'Come back', 'Wiggle your fingers and toes. Open your eyes when you’re ready.', 30),
+  ],
+});
+
+write({
+  id: 'grounding-54321',
+  title: '5-4-3-2-1 Grounding',
+  description: 'A three-minute reset for an anxious or racing mind: name what your senses notice, counting down from five.',
+  cover: null,
+  category: 'exercise',
+  settings: CALM,
+  cards: [
+    title('pause', 'Pause', 'Feet on the floor. One slow breath.', 15),
+    title('see', '5 things you can see', 'Look around. Name them, out loud or in your head.', 40),
+    title('feel', '4 things you can feel', 'Your clothes, the chair, the air on your skin.', 35),
+    title('hear', '3 things you can hear', 'Near and far.', 30),
+    title('smell', '2 things you can smell', 'Or two smells you like.', 25),
+    title('taste', '1 thing you can taste', 'Or one thing you’re grateful for.', 20),
+    title('breathe', 'One more breath', 'You’re here.', 15),
+  ],
+});
+
+// ------------------------------------------------------------------ Kettlebells
+// Sized for pairs of 5, 10, 15 and 20 lb bells. The weight on each card is a starting point.
+const KB = { autoplay: true, transition: 'slide', switchSeconds: 5, leadInSeconds: 10, beeps: true, speak: true } as const;
+
+write({
+  id: 'kettlebell-full-body',
+  title: 'Kettlebell Full Body',
+  description: 'Three rounds of eight moves, 40 s on and 20 s off, about 26 minutes. Squat, hinge, push, pull, lunge and carry with pairs of 10–20 lb bells.',
+  cover: 'kb-swing.svg',
+  category: 'exercise',
+  settings: DeckSettings.parse({ ...KB, rounds: 3, restSeconds: 20, roundRestSeconds: 60, defaultDuration: 40 }),
+  cards: [
+    ex('kb-goblet-squat', 'Goblet Squat', 40, ['Hold one bell by the horns at your chest', 'Sit down between your heels, chest tall', 'Elbows brush the inside of the knees', 'Drive up through the whole foot'], { reps: 'One 20', notes: 'Too easy by round 3? Pause 2 s at the bottom.' }),
+    ex('kb-swing', 'Two-Hand Swing', 40, ['Hike the bell back between your legs', 'Snap the hips forward; the arms just hang on', 'Bell floats to chest height, not higher', 'Back flat; it’s a hinge, not a squat'], { reps: 'One 20', notes: 'Power comes from the hips. If your arms or low back burn, go lighter and reset.' }),
+    ex('kb-row', 'Bent-Over Row', 40, ['Hinge forward, back flat, knees soft', 'Pull both bells to your lower ribs', 'Squeeze the shoulder blades, lower slowly'], { reps: 'Pair of 15s' }),
+    ex('kb-press', 'Overhead Press', 40, ['Start with the bells racked at your shoulders', 'Squeeze glutes and abs, press straight up', 'Biceps by the ears at the top', 'Lower back to the rack under control'], { reps: 'Pair of 10s', notes: 'Step up to the 15s once 10 clean reps feel easy.' }),
+    ex('kb-lunge', 'Reverse Lunge', 30, ['Bells at your sides', 'Step back, lower the back knee toward the floor', 'Front shin stays upright', 'Push through the front heel to stand'], { reps: 'Pair of 10s', sides: true }),
+    ex('kb-floor-press', 'Floor Press', 40, ['Lie on your back, knees bent', 'Upper arms on the floor at 45°', 'Press both bells straight up over the chest', 'Lower until the elbows touch down'], { reps: 'Pair of 15s' }),
+    ex('kb-rdl', 'Romanian Deadlift', 40, ['Bells in front of your thighs', 'Push the hips back, bells slide down the legs', 'Stop at mid-shin with a flat back', 'Stand tall by squeezing the glutes'], { reps: 'Pair of 20s' }),
+    ex('kb-carry', 'Farmer Carry', 40, ['A bell in each hand, arms long', 'Stand tall, shoulders down and back', 'Walk slow, short steps; turn around as needed', 'No room? March in place'], { reps: 'Pair of 20s' }),
+  ],
+});
+
+write({
+  id: 'kettlebell-arms-shoulders',
+  title: 'Kettlebell Arms & Shoulders',
+  description: 'Three rounds, 30 s on and 15 s off, about 12 minutes. Uses the light bells: halos, curls, raises, presses and rows.',
+  cover: 'kb-lateral-raise.svg',
+  category: 'exercise',
+  settings: DeckSettings.parse({ ...KB, rounds: 3, restSeconds: 15, roundRestSeconds: 45, defaultDuration: 30 }),
+  cards: [
+    ex('kb-halo', 'Halo', 30, ['Hold one bell upside down by the horns', 'Circle it slowly around your head', 'Ribs down, don’t arch the back', 'Switch direction halfway'], { reps: 'One 10' }),
+    ex('kb-curl', 'Biceps Curl', 30, ['Elbows pinned at your sides', 'Curl both bells up, palms facing up', 'Lower slowly, all the way down'], { reps: 'Pair of 10s', notes: 'Pair of 15s if 12 reps feel easy.' }),
+    ex('kb-lateral-raise', 'Lateral Raise', 30, ['Bells at your sides, slight bend in the elbows', 'Raise out to shoulder height, no higher', 'Lead with the elbows; lower slowly'], { reps: 'Pair of 5s' }),
+    ex('kb-press', 'Overhead Press', 30, ['Start with the bells racked at your shoulders', 'Press straight up, biceps by the ears', 'Lower back to the rack under control'], { reps: 'Pair of 10s' }),
+    ex('kb-row', 'Bent-Over Row', 30, ['Hinge forward, back flat, knees soft', 'Pull both bells to your lower ribs', 'Squeeze the shoulder blades, lower slowly'], { reps: 'Pair of 15s' }),
+  ],
+});
+
 write({
   id: 'box-breathing',
   title: 'Box Breathing',
-  description: 'Four counts in, hold, out, hold. Loops until you stop it. Good for winding down or settling nerves before a speech.',
+  description: 'Four counts in, hold, out, hold, repeating on an even beat until you stop it. Good for winding down or settling nerves before a speech.',
   cover: null,
   category: 'exercise',
-  settings: DeckSettings.parse({ autoplay: true, loop: true, transition: 'fade', leadInSeconds: 5, defaultDuration: 4, beeps: false, speak: true }),
+  settings: BREATH,
   cards: [
     title('in', 'Breathe in', 'through your nose', 4),
     title('hold-1', 'Hold', '', 4),
@@ -232,47 +333,127 @@ write({
   ],
 });
 
+// ------------------------------------------------------------------ Engine maintenance
+// Sources: Harbor Freight manual for item 70476 (Predator 13000 tri-fuel, 458 cc), the Rato
+// 740 owner's manual (the BBC62's R740 engine), BigBear's BBC62 manual (oil 1.6 L 10W-30 API SJ;
+// its assembly manual's 2.4 L is a known misprint), and Subaru bulletin 02-189-22 (drain plug
+// torque and gasket). The Crosstrek's fill is from spec sites, so that deck fills to the dipstick.
+const SHOP = DeckSettings.parse({ autoplay: false, transition: 'slide', defaultDuration: null, beeps: true, speak: false, showNotes: true });
+
 write({
-  id: 'pour-over-coffee',
-  title: 'Pour-Over Coffee',
-  description: 'A timed 1:16 pour-over: 20 g coffee, 320 g water. Bloom, three pours, drawdown, about 3½ minutes.',
+  id: 'crosstrek-oil-change',
+  title: 'Crosstrek Oil Change',
+  description: '2021 Crosstrek Sport (2.5 L): 0W-20 synthetic, new filter and drain-plug gasket. About 45 minutes in the driveway.',
   cover: null,
   category: 'how-to',
-  settings: DeckSettings.parse({ autoplay: true, transition: 'fade', defaultDuration: 30, beeps: true, speak: false }),
+  settings: SHOP,
   cards: [
-    title('setup', 'Pour-Over', '20 g coffee, ground medium-fine · 320 g water just off the boil (~95 °C) · press next to start the clock', null),
-    txt('rinse', 'Rinse & load', 'Rinse the paper filter with hot water and dump it.\n\nAdd the grounds, shake the bed level, tare the scale.'),
-    timed('bloom', 'Bloom', 'Pour 50 g, enough to wet every ground. Give it a gentle swirl.\n\nLet it degas.', 45),
-    timed('pour-1', 'First pour → 150 g', 'Slow spirals from the center out. Avoid the filter walls.', 30),
-    timed('pour-2', 'Second pour → 250 g', 'Same slow spirals. Keep the water level steady.', 30),
-    timed('pour-3', 'Final pour → 320 g', 'Finish the water, then one gentle swirl to flatten the bed.', 30),
-    timed('drawdown', 'Drawdown', 'Let it drain. Done around 3:30. Much longer means grind coarser next time; much faster, finer.', 60),
-    title('enjoy', 'Enjoy ☕', '', null),
+    title('start', 'Crosstrek Oil Change', '2021 Crosstrek Sport · 2.5 L boxer (FB25)', null, 'Subaru’s schedule is 6,000 miles or 6 months; check your Warranty & Maintenance booklet.'),
+    txt('parts', 'What you need', '• 5 qt of 0W-20 full synthetic (API SP / ILSAC GF-6)\n• Oil filter: Subaru 15208AA160 (now superseded by 15208AA21A)\n• Drain plug gasket: 803916010 (one-time use)\n• 14 or 17 mm wrench (black original plug is 14 mm, plated replacement 17 mm)\n• Filter wrench, drain pan, funnel, torque wrench, gloves, ramps or jack stands', 'Confirm the filter number against your VIN at the parts counter.'),
+    txt('warm', '1 · Warm it up', 'Drive for 5 minutes or idle for a few, so the oil flows. Park on level ground, engine off, parking brake on.', 'Warm, not hot: the oil and exhaust can burn you.'),
+    txt('lift', '2 · Get underneath', 'Drive up on ramps or lift on the jack points and set jack stands. Never work under a car held only by a jack.\n\nOpen the access panel in the plastic undercover to reach the drain plug and the filter.'),
+    txt('fill-cap', '3 · Open the fill cap', 'Pop the hood and take off the oil fill cap. Lets the oil drain faster, and reminds you the engine is empty.'),
+    timed('drain', '4 · Drain the oil', 'Pan under the drain plug. Loosen it, finish by hand pushing inward, then pull it away quickly.\n\nLet it drain until it’s just dripping.', 300, 'Check the old gasket came off with the plug, not stuck to the pan.'),
+    txt('plug', '5 · Drain plug back in', 'New gasket 803916010 on the plug. Thread it in by hand, then torque to 30.8 ft-lb (41.7 N·m).', 'Spec from Subaru bulletin 02-189-22. Stripped pans come from overtightening.'),
+    txt('filter-off', '6 · Old filter off', 'Move the pan under the filter. Unscrew it with the filter wrench; it will dribble oil. Make sure the old rubber gasket came off with it.'),
+    txt('filter-on', '7 · New filter on', 'Wipe the mounting face clean. Smear fresh oil on the new filter’s gasket.\n\nSpin it on by hand until the gasket touches, then ¾ turn more by hand. No tools.'),
+    txt('fill', '8 · Fill', 'Close the undercover panel, lower the car to level ground.\n\nPour in 4 quarts, then wait a minute and check the dipstick.', 'Spec sites list about 4.4 qt with the filter for the 2.5 L; the owner’s manual is the final word.'),
+    txt('top-up', '9 · Top up to the mark', 'Add a little at a time until the dipstick reads at the upper (F) mark. Don’t overfill. Fill cap back on.'),
+    timed('run', '10 · Run and check', 'Start the engine. The oil light should go out within a few seconds.\n\nLet it idle while you look underneath for drips at the plug and filter.', 60),
+    txt('final', '11 · Final check', 'Engine off, wait 5 minutes, check the dipstick again and top up if needed.\n\nReset the maintenance reminder if yours shows one. Take the old oil and filter to a recycler.'),
+  ],
+});
+
+write({
+  id: 'chipper-oil-change',
+  title: 'BBC62 Chipper: Oil Change',
+  description: 'BigBear BBC62 with the Rato R740 V-twin: drain and refill with 1.6 L of 10W-30. First change at 20 hours, then every 6 months or 250 hours.',
+  cover: null,
+  category: 'how-to',
+  settings: SHOP,
+  cards: [
+    title('start', 'Chipper Oil Change', 'BigBear BBC62 · Rato R740 V-twin', null, 'Interval: first change after 20 hours of break-in, then every 6 months or 250 hours. Check the level before every use.'),
+    txt('parts', 'What you need', '• 2 qt of SAE 10W-30, API SJ or newer (capacity is 1.6 L ≈ 1.7 qt)\n• Drain pan, wrench for the drain plug, funnel, rags\n• A new drain plug washer if the old one is crushed', 'The chipper’s assembly manual says 2.4 L. That’s a misprint: the engine holds 1.6 L.'),
+    timed('warm', '1 · Warm it up', 'Run the engine for a few minutes with nothing in the hopper. Warm oil drains faster and carries more of the dirt out.', 180),
+    txt('safe', '2 · Make it safe', 'Engine off, key out. Wait until the rotor has completely stopped.\n\nDisconnect the battery’s negative cable, and pull both spark plug caps.', 'The rotor coasts for a long time. Never reach toward it until it’s still.'),
+    txt('level', '3 · Level and open', 'Make sure the chipper sits level. Wipe around the dipstick, then pull it out.'),
+    timed('drain', '4 · Drain', 'Pan under the drain plug at the base of the engine. Remove the plug and its washer and let the oil drain completely.', 300),
+    txt('plug', '5 · Plug back in', 'Reinstall the drain plug with its washer and tighten it securely. Wipe up any spill.'),
+    txt('fill', '6 · Fill', 'Pour in about 1.4 L (1½ qt) of 10W-30, then check the dipstick.\n\nTo check: wipe it, rest it in the hole without screwing it in, pull it out and read it.'),
+    txt('top-up', '7 · Top up', 'Add a little at a time to the upper mark. Stop there: a buyer who filled to 2 L found it over-full.'),
+    txt('finish', '8 · Finish', 'Dipstick in and tight. Reconnect the spark plug caps and the battery.\n\nStart it, run a minute, stop, wait, and check the level and the drain plug for leaks.'),
+  ],
+});
+
+write({
+  id: 'chipper-carburetor',
+  title: 'BBC62 Chipper: Clean the Carburetor',
+  description: 'Stale gas varnishes the carburetor and the engine surges, won’t idle or won’t start. Drain the bowl and clean the main jet and needle valve on the Rato R740.',
+  cover: null,
+  category: 'how-to',
+  settings: SHOP,
+  cards: [
+    title('start', 'Clean the Carburetor', 'BigBear BBC62 · Rato R740 V-twin', null, 'Symptoms: surging, hunting at full throttle, losing power, or needing choke to run. Work outside, away from flames: gasoline vapor ignites easily.'),
+    txt('parts', 'What you need', '• Carburetor cleaner spray and safety glasses\n• Compressed air (a can is fine)\n• Screwdrivers and small sockets, a container for fuel, rags\n• A bowl gasket if the old one is torn\n• Fresh gas with stabilizer for afterwards'),
+    txt('safe', '1 · Make it safe', 'Engine off and cold. Key out, rotor stopped.\n\nDisconnect the battery’s negative cable and pull both spark plug caps. Turn the fuel cock OFF.'),
+    txt('air', '2 · Air cleaner off', 'Remove the air cleaner cover, the element, and the housing so you can reach the carburetor. Keep dirt out of the open intake.'),
+    timed('drain', '3 · Drain the bowl', 'Container under the carburetor. Remove the drain plug at the bottom of the float bowl and let the fuel run out. Look at it: cloudy, dark or smelling like varnish means stale gas.', 120),
+    txt('bowl', '4 · Bowl off', 'Remove the float bowl from the bottom of the carburetor. Note how the gasket sits. Expect a little more fuel.'),
+    txt('jet', '5 · Clean the main jet', 'Unscrew the main jet. Spray carb cleaner through it, then blow it out with air. Hold it to the light: the hole should be perfectly round and clear.', 'Never push wire or a drill bit through a jet: it enlarges the hole and the engine will run rich.'),
+    txt('needle', '6 · Float and needle', 'Check that the float swings freely and the needle valve slides without sticking. Spray and blow out the needle seat and every passage you can see.'),
+    txt('clean-bowl', '7 · Clean the bowl', 'Scrub out varnish and sediment from the bowl with carb cleaner and a rag. Blow the drain plug hole clear.'),
+    txt('reassemble', '8 · Put it back together', 'Main jet in snug, gasket seated evenly, bowl on, drain plug in. Air cleaner housing, element and cover back on.'),
+    txt('leaks', '9 · Fuel on, check for leaks', 'Fill with fresh stabilized gas. Turn the fuel cock ON and watch the bowl for a minute. Any drip: tighten or reseat the gasket.'),
+    timed('run', '10 · Start and warm up', 'Reconnect the plug caps and the battery. Start it with choke, ease the choke off, and let it warm up before chipping.', 180, 'Still surging? A full teardown (pilot jet, passages) or a replacement carburetor is next; a dealer can do either.'),
+    txt('prevent', 'Next time', 'Use stabilized gas, no more than E10.\n\nBefore storing it for a season: fuel cock OFF, open the bowl drain plug, then fuel cock ON to drain the tank through the carburetor. Plug back in.'),
+  ],
+});
+
+write({
+  id: 'generator-oil-change',
+  title: 'Predator 13000: Oil Change',
+  description: 'Predator 13000 tri-fuel (458 cc): drain and refill with 1.3 qt of 10W-30. Also part of putting it away for storage.',
+  cover: null,
+  category: 'how-to',
+  settings: SHOP,
+  cards: [
+    title('start', 'Generator Oil Change', 'Predator 13000 tri-fuel · 458 cc', null, 'Check the oil before every use. The change interval is in the maintenance table on page 28 of the manual.'),
+    txt('parts', 'What you need', '• 1.5 qt of SAE 10W-30 (5W-30 when it’s cold out); capacity is 1.3 qt / 1.2 L\n• Drain pan, wrench for the drain plug, funnel, rags'),
+    txt('safe', '1 · Make it safe', 'Engine / Battery switch to STOP. Let it cool until it’s warm, not hot.\n\nClose the gasoline fuel valve and pull the spark plug cap.', 'The manual says to wait for the engine to cool: hot oil burns.'),
+    txt('access', '2 · Open it up', 'On level ground, open the oil drain door and the access panel. Center the drain pan under the oil drain plug.'),
+    timed('drain', '3 · Drain', 'Remove the oil drain plug. Tilt the generator slightly toward the drain so it empties completely.', 300),
+    txt('plug', '4 · Plug back in', 'Tilt the generator, reinstall the drain plug, then set it back down level.'),
+    txt('fill', '5 · Fill', 'Clean around the oil fill cap / dipstick and unscrew it. Add about 1 qt of 10W-30, then check.', 'Keep it level while filling, or you’ll overfill.'),
+    txt('check', '6 · Check the level', 'Insert the dipstick without threading it in, then pull it out. Full is oil right up to the edge of the fill hole. Add a little at a time until it is.'),
+    txt('finish', '7 · Finish', 'Thread the cap / dipstick back in. Close the access panel and the oil drain door. Reconnect the spark plug cap.\n\nRecycle the old oil.'),
+  ],
+});
+
+write({
+  id: 'generator-carburetor',
+  title: 'Predator 13000: Clean the Carburetor',
+  description: 'Surging or won’t start on gasoline? Drain the bowl and clean the main jet, using the same steps as the manual’s altitude-jet swap.',
+  cover: null,
+  category: 'how-to',
+  settings: SHOP,
+  cards: [
+    title('start', 'Clean the Carburetor', 'Predator 13000 tri-fuel', null, 'If it runs fine on propane but not on gas, the gas side of the carburetor is gummed up. The manual lists a full carburetor cleaning as a qualified-technician job (yearly or 300 hours); this deck covers the bowl and main jet, the usual fix.'),
+    txt('parts', 'What you need', '• Carburetor screwdriver (for the main jet)\n• Carb cleaner, compressed air, safety glasses\n• A bowl to catch fuel, rags\n• Spare fuel cup seal and bolt seal: the high-altitude kit includes them'),
+    txt('safe', '1 · Make it safe', 'Switch to STOP and let the engine cool. Work outside, no flames, no smoking.\n\nClose the gasoline fuel valve, turn the fuel selector to STORAGE, and pull the spark plug cap.'),
+    txt('air', '2 · Move the air cleaner', 'Remove the air cleaner cover, the foam filter and the deflecting plate. Remove the nuts so the air cleaner housing can move aside.'),
+    timed('drain', '3 · Drain the bowl', 'Container under the carburetor. Remove the drain bolt at the bottom of the carburetor bowl and let the fuel drain completely. Then put the drain bolt back.', 120),
+    txt('solenoid', '4 · Solenoid off', 'Bowl under the fuel cup. Unthread the screws holding the solenoid, then separate the solenoid and its seal from the bolt.', 'Not every unit has a solenoid; skip this if yours doesn’t.'),
+    txt('cup', '5 · Fuel cup off', 'Unthread the bolt holding the fuel cup. Remove the bolt, bolt seal, fuel cup and fuel cup seal.'),
+    txt('jet', '6 · Main jet out', 'Unscrew the main jet with the carburetor screwdriver.\n\nThe mixing tube is held in by the jet and may fall out. Note which way it faces.'),
+    txt('clean', '7 · Clean', 'Spray carb cleaner through the main jet and the mixing tube, then blow them out with air. The jet hole should be round and clear against the light.\n\nScrub varnish out of the fuel cup.', 'Never push wire through the jet.'),
+    txt('reassemble', '8 · Reassemble', 'Mixing tube back the same way, then the main jet. Fuel cup seal, fuel cup, bolt seal and bolt: use the new seals if the old ones are damaged.\n\nStart the bolt by finger so it doesn’t cross-thread, then snug it with a wrench.'),
+    txt('rest', '9 · Solenoid and air cleaner', 'Solenoid and seal back on with their screws. Air cleaner housing, deflecting plate, foam filter and cover back on; reattach any hoses.'),
+    txt('test', '10 · Test', 'Wipe up spills and let the fumes clear before starting. Open the gasoline fuel valve, set the selector to gasoline, check for drips, then start it and let it run.', 'Still rough? The pilot jet and passages need a full cleaning, which the manual leaves to a technician.'),
+    txt('prevent', 'Next time', 'Stabilizer in every tank of gas, never more than E10.\n\nBefore storage: fuel valve closed, selector on STORAGE, drain the carburetor bowl. Run it 15–20 minutes every 3 months.\n\nOr run it on propane, which never gums up.'),
   ],
 });
 
 // ================================================================== SPEECH
-
-write({
-  id: 'homelab-lightning-talk',
-  title: 'My Homelab in 5 Minutes',
-  description: 'A lightning talk on timed autoplay: each card gives you ~30 s, so the deck paces you. Notes show your cues.',
-  cover: null,
-  category: 'speech',
-  settings: DeckSettings.parse({ autoplay: true, transition: 'slide', defaultDuration: 30, beeps: false, speak: false, showNotes: true }),
-  cards: [
-    title('title', 'My Homelab in 5 Minutes', 'One OptiPlex, a stack of containers, zero open ports', 20),
-    timed('why', 'Why', 'I wanted my own services at home (docs, media, DNS) without renting them from anyone.', 30, 'Ask: who here pays for 5+ subscriptions?'),
-    timed('box', 'The box', 'A Dell OptiPlex 7080 on a gigabit cable to the router.\n\nQuiet, cheap, sips power.', 30, 'Hold up a photo, or just gesture at "a shoebox".'),
-    timed('names', 'Names, not IP addresses', 'AdGuard Home answers every *.home name.\n\nlibrary.home, plex.home, kuma.home: all the same machine.', 30),
-    timed('door', 'One front door', 'Caddy sits in front and routes each name to the right container.', 30, 'Mention: adding a service = one Caddy line + one DNS name.'),
-    timed('away', 'Away from home', 'No ports open to the internet.\n\nTailscale puts my phone on the home network from anywhere.', 30, 'This is the security punchline. Slow down.'),
-    timed('runs', 'What runs on it', 'Plex · my notes library · Uptime Kuma watching everything · NocoDB · and the slides you’re looking at.', 30, 'Pause for the meta laugh.'),
-    timed('learned', 'What I learned', 'Write it down. Every fix goes into the docs library, so future me never starts from zero.', 30),
-    timed('try', 'Try it', 'Any old office PC is a homelab.\n\nStart with one service you’ll actually use.', 30),
-    title('thanks', 'Thanks!', 'Questions?', null),
-  ],
-});
 
 const ignite: [string, string][] = [
   ['Hook', 'Open with a surprising fact, a question, or a tiny story. No “Hi, my name is”.'],
@@ -296,6 +477,7 @@ const ignite: [string, string][] = [
   ['One line', 'The single sentence you want them to repeat later.'],
   ['Close', 'Thank them. Stop talking. Smile.'],
 ];
+
 write({
   id: 'ignite-talk-template',
   title: 'Ignite Talk Template',

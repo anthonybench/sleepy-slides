@@ -25,7 +25,7 @@ kept awake. No accounts, no database: every deck is a folder on disk.
 
 |     |                                                                                                                  |
 | --- | ---------------------------------------------------------------------------------------------------------------- |
-| ⏱️  | **Hands-free playback.** Timed cards advance on their own, with a get-ready countdown, rests, rounds and loops.  |
+| ⏱️  | **Hands-free playback.** Timed cards advance on their own, with a get-ready countdown, rests, rounds and seamless loops. |
 | 🔔  | **Cues you can hear.** 3-2-1 beeps and spoken "next up" announcements, so you never have to look at the screen. |
 | ↔️  | **Both sides.** Mark a stretch as two-sided and it plays left, a switch-sides pause, then right.                 |
 | 🎤  | **Teleprompter.** Big text cards for speeches, with your private notes underneath. Timed or wait-for-me.         |
@@ -38,12 +38,12 @@ kept awake. No accounts, no database: every deck is a folder on disk.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/assets/player-exercise.png" alt="An exercise card: stick figure, big timer and form cues"></td>
-    <td width="50%"><img src="docs/assets/teleprompter.png" alt="A teleprompter card from the wedding toast example, with a speaker note"></td>
+    <td width="50%"><img src="docs/assets/player-exercise.png" alt="A kettlebell swing card: stick figure, weight, big timer and form cues"></td>
+    <td width="50%"><img src="docs/assets/teleprompter.png" alt="A timed teleprompter card from the Ignite talk template"></td>
   </tr>
   <tr>
     <td align="center"><b>Exercise</b>: figure, timer, form cues</td>
-    <td align="center"><b>Speech</b>: teleprompter text and notes</td>
+    <td align="center"><b>Speech</b>: teleprompter text, timed or not</td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/assets/howto.png" alt="A how-to image card showing a breaker panel diagram"></td>
@@ -83,12 +83,14 @@ The container runs as uid 1000 (`node`), so a bind-mounted data folder must be w
 
 Each example is added to the data folder once. Delete one and it stays deleted.
 
-| Exercise              | How-to                 | Speech                   |
-| --------------------- | ---------------------- | ------------------------ |
-| 7-Minute Workout      | Jump-Start a Car       | Wedding Toast            |
-| Quick Sciatica Stretch | Pour-Over Coffee       | My Homelab in 5 Minutes  |
-| Desk Break Mobility   | Switch to the Generator | Ignite Talk Template (20 × 15 s) |
-| Box Breathing (loops) | Back to the Grid       |                          |
+| Exercise                                                        | Breathing and meditation                    | How-to                                   | Speech               |
+| --------------------------------------------------------------- | ------------------------------------------- | ---------------------------------------- | -------------------- |
+| 7-Minute Workout, Kettlebell Full Body, Kettlebell Arms & Shoulders | Box Breathing, 4-7-8, Coherent Breathing     | Switch to the Generator, Back to the Grid | Ignite Talk Template |
+| Quick Sciatica Stretch, Desk Break Mobility                     | Physiological Sigh, Body Scan, 5-4-3-2-1 Grounding | Oil changes and carburetor cleaning: Crosstrek, chipper, generator; Jump-Start a Car | |
+
+Breathing decks repeat on an even beat until you stop them: the "Get ready" plays once, then the
+cycle loops with no gap. The kettlebell decks are sized for pairs of 5, 10, 15 and 20 lb bells,
+with the suggested weight on each card. Breathing and meditation decks are filed under Exercise.
 
 The exercise figures are generated SVG stick figures (`scripts/gen-figures.ts`), so there are no
 third-party images.

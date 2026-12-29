@@ -1,0 +1,153 @@
+{
+  "id": "generator-carburetor",
+  "title": "Predator 13000: Clean the Carburetor",
+  "description": "Surging or won’t start on gasoline? Drain the bowl and clean the main jet, using the same steps as the manual’s altitude-jet swap.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": true,
+    "speak": false,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "start",
+      "duration": null,
+      "notes": "If it runs fine on propane but not on gas, the gas side of the carburetor is gummed up. The manual lists a full carburetor cleaning as a qualified-technician job (yearly or 300 hours); this deck covers the bowl and main jet, the usual fix.",
+      "layout": "title",
+      "title": "Clean the Carburetor",
+      "subtitle": "Predator 13000 tri-fuel"
+    },
+    {
+      "id": "parts",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "What you need",
+      "body": "• Carburetor screwdriver (for the main jet)\n• Carb cleaner, compressed air, safety glasses\n• A bowl to catch fuel, rags\n• Spare fuel cup seal and bolt seal: the high-altitude kit includes them",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "safe",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "1 · Make it safe",
+      "body": "Switch to STOP and let the engine cool. Work outside, no flames, no smoking.\n\nClose the gasoline fuel valve, turn the fuel selector to STORAGE, and pull the spark plug cap.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "air",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "2 · Move the air cleaner",
+      "body": "Remove the air cleaner cover, the foam filter and the deflecting plate. Remove the nuts so the air cleaner housing can move aside.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "drain",
+      "duration": 120,
+      "notes": "",
+      "layout": "text",
+      "title": "3 · Drain the bowl",
+      "body": "Container under the carburetor. Remove the drain bolt at the bottom of the carburetor bowl and let the fuel drain completely. Then put the drain bolt back.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "solenoid",
+      "duration": null,
+      "notes": "Not every unit has a solenoid; skip this if yours doesn’t.",
+      "layout": "text",
+      "title": "4 · Solenoid off",
+      "body": "Bowl under the fuel cup. Unthread the screws holding the solenoid, then separate the solenoid and its seal from the bolt.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "cup",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "5 · Fuel cup off",
+      "body": "Unthread the bolt holding the fuel cup. Remove the bolt, bolt seal, fuel cup and fuel cup seal.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "jet",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "6 · Main jet out",
+      "body": "Unscrew the main jet with the carburetor screwdriver.\n\nThe mixing tube is held in by the jet and may fall out. Note which way it faces.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "clean",
+      "duration": null,
+      "notes": "Never push wire through the jet.",
+      "layout": "text",
+      "title": "7 · Clean",
+      "body": "Spray carb cleaner through the main jet and the mixing tube, then blow them out with air. The jet hole should be round and clear against the light.\n\nScrub varnish out of the fuel cup.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "reassemble",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "8 · Reassemble",
+      "body": "Mixing tube back the same way, then the main jet. Fuel cup seal, fuel cup, bolt seal and bolt: use the new seals if the old ones are damaged.\n\nStart the bolt by finger so it doesn’t cross-thread, then snug it with a wrench.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "rest",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "9 · Solenoid and air cleaner",
+      "body": "Solenoid and seal back on with their screws. Air cleaner housing, deflecting plate, foam filter and cover back on; reattach any hoses.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "test",
+      "duration": null,
+      "notes": "Still rough? The pilot jet and passages need a full cleaning, which the manual leaves to a technician.",
+      "layout": "text",
+      "title": "10 · Test",
+      "body": "Wipe up spills and let the fumes clear before starting. Open the gasoline fuel valve, set the selector to gasoline, check for drips, then start it and let it run.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "prevent",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "Next time",
+      "body": "Stabilizer in every tank of gas, never more than E10.\n\nBefore storage: fuel valve closed, selector on STORAGE, drain the carburetor bowl. Run it 15–20 minutes every 3 months.\n\nOr run it on propane, which never gums up.",
+      "size": "lg",
+      "align": "start"
+    }
+  ]
+}

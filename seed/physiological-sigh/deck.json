@@ -1,0 +1,49 @@
+{
+  "id": "physiological-sigh",
+  "title": "Physiological Sigh",
+  "description": "A double inhale through the nose, then a long, slow exhale. The quickest way to take the edge off; a minute or two is plenty. Repeats until you stop it.",
+  "cover": null,
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": true,
+    "transition": "fade",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 3,
+    "defaultDuration": 4,
+    "beeps": false,
+    "speak": true,
+    "showNotes": false
+  },
+  "cards": [
+    {
+      "id": "in",
+      "duration": 2,
+      "notes": "",
+      "layout": "title",
+      "title": "Breathe in",
+      "subtitle": "through your nose"
+    },
+    {
+      "id": "top-up",
+      "duration": 1,
+      "notes": "",
+      "layout": "title",
+      "title": "In again",
+      "subtitle": "a short sip on top"
+    },
+    {
+      "id": "out",
+      "duration": 6,
+      "notes": "",
+      "layout": "title",
+      "title": "Long breath out",
+      "subtitle": "slowly, through your mouth, until empty"
+    }
+  ]
+}

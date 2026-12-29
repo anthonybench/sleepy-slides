@@ -1,0 +1,153 @@
+{
+  "id": "chipper-carburetor",
+  "title": "BBC62 Chipper: Clean the Carburetor",
+  "description": "Stale gas varnishes the carburetor and the engine surges, won’t idle or won’t start. Drain the bowl and clean the main jet and needle valve on the Rato R740.",
+  "cover": null,
+  "category": "how-to",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": false,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 0,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": true,
+    "speak": false,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "start",
+      "duration": null,
+      "notes": "Symptoms: surging, hunting at full throttle, losing power, or needing choke to run. Work outside, away from flames: gasoline vapor ignites easily.",
+      "layout": "title",
+      "title": "Clean the Carburetor",
+      "subtitle": "BigBear BBC62 · Rato R740 V-twin"
+    },
+    {
+      "id": "parts",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "What you need",
+      "body": "• Carburetor cleaner spray and safety glasses\n• Compressed air (a can is fine)\n• Screwdrivers and small sockets, a container for fuel, rags\n• A bowl gasket if the old one is torn\n• Fresh gas with stabilizer for afterwards",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "safe",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "1 · Make it safe",
+      "body": "Engine off and cold. Key out, rotor stopped.\n\nDisconnect the battery’s negative cable and pull both spark plug caps. Turn the fuel cock OFF.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "air",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "2 · Air cleaner off",
+      "body": "Remove the air cleaner cover, the element, and the housing so you can reach the carburetor. Keep dirt out of the open intake.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "drain",
+      "duration": 120,
+      "notes": "",
+      "layout": "text",
+      "title": "3 · Drain the bowl",
+      "body": "Container under the carburetor. Remove the drain plug at the bottom of the float bowl and let the fuel run out. Look at it: cloudy, dark or smelling like varnish means stale gas.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "bowl",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "4 · Bowl off",
+      "body": "Remove the float bowl from the bottom of the carburetor. Note how the gasket sits. Expect a little more fuel.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "jet",
+      "duration": null,
+      "notes": "Never push wire or a drill bit through a jet: it enlarges the hole and the engine will run rich.",
+      "layout": "text",
+      "title": "5 · Clean the main jet",
+      "body": "Unscrew the main jet. Spray carb cleaner through it, then blow it out with air. Hold it to the light: the hole should be perfectly round and clear.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "needle",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "6 · Float and needle",
+      "body": "Check that the float swings freely and the needle valve slides without sticking. Spray and blow out the needle seat and every passage you can see.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "clean-bowl",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "7 · Clean the bowl",
+      "body": "Scrub out varnish and sediment from the bowl with carb cleaner and a rag. Blow the drain plug hole clear.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "reassemble",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "8 · Put it back together",
+      "body": "Main jet in snug, gasket seated evenly, bowl on, drain plug in. Air cleaner housing, element and cover back on.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "leaks",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "9 · Fuel on, check for leaks",
+      "body": "Fill with fresh stabilized gas. Turn the fuel cock ON and watch the bowl for a minute. Any drip: tighten or reseat the gasket.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "run",
+      "duration": 180,
+      "notes": "Still surging? A full teardown (pilot jet, passages) or a replacement carburetor is next; a dealer can do either.",
+      "layout": "text",
+      "title": "10 · Start and warm up",
+      "body": "Reconnect the plug caps and the battery. Start it with choke, ease the choke off, and let it warm up before chipping.",
+      "size": "lg",
+      "align": "start"
+    },
+    {
+      "id": "prevent",
+      "duration": null,
+      "notes": "",
+      "layout": "text",
+      "title": "Next time",
+      "body": "Use stabilized gas, no more than E10.\n\nBefore storing it for a season: fuel cock OFF, open the bowl drain plug, then fuel cock ON to drain the tank through the carburetor. Plug back in.",
+      "size": "lg",
+      "align": "start"
+    }
+  ]
+}
