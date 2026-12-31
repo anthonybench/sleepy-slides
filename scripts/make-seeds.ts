@@ -132,6 +132,62 @@ function timed(id: string, t: string, body: string, duration: number | null, not
 
 // ================================================================== EXERCISE
 
+// ------------------------------------------------------------------ Gym days A / B / C
+// From the user's gym note: every exercise is 4 sets of 8 reps, dumbbells or kettlebells.
+// Each set is its own wait-for-me card; the automatic rest between exercise cards is the
+// rest between sets, with the next set previewed.
+const GYM = DeckSettings.parse({ autoplay: true, transition: 'slide', restSeconds: 90, leadInSeconds: 0, defaultDuration: null, beeps: true, speak: true, showNotes: true });
+function sets(id: string, name: string, weight: string, cues: string[], notes = ''): Card[] {
+  return [1, 2, 3, 4].map((n) => ({
+    ...ex(`${id}-${n}`, name, 0, cues, { image: `${id}.svg`, reps: `Set ${n} of 4 · 8 reps · ${weight}`, notes }),
+    duration: null,
+  }));
+}
+
+write({
+  id: 'gym-day-a',
+  title: 'Gym Day A',
+  description: 'Flat bench 40 · incline bench 35 · overhead press 15 · squats 20. Four sets of 8, 90 s rest between sets.',
+  cover: 'db-bench-press.svg',
+  category: 'exercise',
+  settings: GYM,
+  cards: [
+    ...sets('db-bench-press', 'Flat Bench Press', '40 lb', ['Feet flat, shoulder blades pinched into the bench', 'Lower to the sides of your chest', 'Press up and slightly together']),
+    ...sets('db-incline-press', 'Incline Bench Press', '35 lb', ['Bench at about 30°', 'Lower to the upper chest, elbows at 45°', 'Press up over the collarbones']),
+    ...sets('db-overhead-press', 'Overhead Dumbbell Press', '15 lb', ['Start at shoulder height, palms forward', 'Squeeze glutes and abs; don’t lean back', 'Press straight up, biceps by the ears']),
+    ...sets('db-squat', 'Squats', '20 lb', ['Weights at your sides or one held at your chest', 'Sit back and down, chest up', 'Thighs to parallel, knees track over toes']),
+  ],
+});
+
+write({
+  id: 'gym-day-b',
+  title: 'Gym Day B',
+  description: 'Pull-ups · 1-leg deadlift 30 · curls 15. Four sets of 8, 90 s rest between sets.',
+  cover: 'pull-up.svg',
+  category: 'exercise',
+  settings: GYM,
+  cards: [
+    ...sets('pull-up', 'Pull-Ups', 'bodyweight', ['Hands just wider than shoulders', 'Pull your chest toward the bar', 'Lower all the way, under control'], 'Can’t get 8? Do what you can, then slow negatives: jump up, lower for 3–5 s.'),
+    ...sets('db-single-leg-deadlift', '1-Leg Deadlift', '30 lb', ['Stand on one leg, soft knee', 'Hinge forward, free leg reaches back', 'Hips square to the floor, back flat', 'Alternate legs, or 8 per leg'], 'Touch a wall with the free hand if balance limits you.'),
+    ...sets('db-curl', 'Curl', '15 lb', ['Elbows pinned at your sides', 'Curl up, palms up, no swinging', 'Lower slowly, all the way down']),
+  ],
+});
+
+write({
+  id: 'gym-day-c',
+  title: 'Gym Day C',
+  description: 'Calf raises 15 · flys 10 · shrugs 25 · curl to overhead press 25. Four sets of 8, 90 s rest between sets.',
+  cover: 'db-shrug.svg',
+  category: 'exercise',
+  settings: GYM,
+  cards: [
+    ...sets('db-calf-raise', 'Calf Raises', '15 lb', ['Weights at your sides', 'Rise as high as you can onto the balls of your feet', 'Pause at the top, lower slowly'], 'Stand on a step edge for a deeper stretch.'),
+    ...sets('db-fly', 'Flys', '10 lb', ['Lie on the bench, weights over your chest', 'Slight bend in the elbows, open wide in an arc', 'Stop at a stretch, squeeze back together']),
+    ...sets('db-shrug', 'Shrugs', '25 lb', ['Weights at your sides, arms long', 'Lift your shoulders straight up to your ears', 'Pause, then lower slowly; don’t roll them']),
+    ...sets('db-curl-press', 'Curl to Overhead Press', '25 lb', ['Curl the weights to your shoulders', 'Rotate palms forward and press overhead', 'Lower to the shoulders, then down to the sides']),
+  ],
+});
+
 // ------------------------------------------------------------------ Breathing and meditation
 // Breathing decks loop on an even beat: the short "Get ready" plays once, then the cycle
 // repeats seamlessly (the engine skips the lead-in on each loop and carries timer overshoot).

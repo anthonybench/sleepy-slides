@@ -22,9 +22,16 @@ interface Pose {
   legNear: Limb;
   legFar?: Limb;
 }
-type Prop = 'floor' | { wall: number } | { chair: { x: number; seat: number; facing: 'left' | 'right' } };
-/** A kettlebell, by the centre of its body; the handle is drawn above it. */
-interface Bell { c: P; far?: boolean }
+type Prop =
+  | 'floor'
+  | { wall: number }
+  | { chair: { x: number; seat: number; facing: 'left' | 'right' } }
+  /** A weight bench: flat seat from x1 to x2 at height y, optionally an inclined back up to `back`. */
+  | { bench: { x1: number; x2: number; y: number; back?: P } }
+  /** A pull-up bar at height y. */
+  | { bar: number };
+/** A kettlebell (by the centre of its body; handle drawn above) or a dumbbell (centred on the grip). */
+interface Bell { c: P; far?: boolean; db?: boolean }
 interface Figure { pose: Pose; ghost?: Pose; props: Prop[]; bells?: Bell[] }
 
 const FIG = '#8f7fe0';
@@ -54,6 +61,16 @@ function drawProp(pr: Prop): string {
   const s = `stroke="${PROP}" stroke-linecap="round" fill="none"`;
   if (pr === 'floor') return `<line x1="12" y1="161" x2="228" y2="161" ${s} stroke-width="3" opacity=".55"/>`;
   if ('wall' in pr) return `<line x1="${pr.wall}" y1="18" x2="${pr.wall}" y2="161" ${s} stroke-width="5"/>`;
+  if ('bar' in pr) return `<line x1="70" y1="${pr.bar}" x2="170" y2="${pr.bar}" ${s} stroke-width="5"/>`;
+  if ('bench' in pr) {
+    const { x1, x2, y, back } = pr.bench;
+    return `<g ${s} stroke-width="5">
+  <line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}"/>
+  <line x1="${x1 + 8}" y1="${y}" x2="${x1 + 8}" y2="161"/>
+  <line x1="${x2 - 8}" y1="${y}" x2="${x2 - 8}" y2="161"/>
+  ${back ? `<line x1="${x1}" y1="${y}" x2="${back[0]}" y2="${back[1]}"/>` : ''}
+</g>`;
+  }
   const { x, seat, facing } = pr.chair;
   const w = 50;
   const back = facing === 'right' ? x : x + w;
@@ -66,7 +83,13 @@ function drawProp(pr: Prop): string {
 }
 
 const BELL = '#7a7f99';
-function drawBell({ c: [x, y], far }: Bell): string {
+function drawBell({ c: [x, y], far, db }: Bell): string {
+  if (db)
+    return `<g opacity="${far ? 0.5 : 1}" fill="${BELL}">
+  <rect x="${x - 11}" y="${y - 1.75}" width="22" height="3.5" rx="1.5"/>
+  <rect x="${x - 14}" y="${y - 8}" width="6" height="16" rx="2"/>
+  <rect x="${x + 8}" y="${y - 8}" width="6" height="16" rx="2"/>
+</g>`;
   return `<g opacity="${far ? 0.5 : 1}">
   <path d="M${x - 6},${y - 5} Q${x - 7},${y - 17} ${x},${y - 17} Q${x + 7},${y - 17} ${x + 6},${y - 5}" fill="none" stroke="${BELL}" stroke-width="3.5" stroke-linecap="round"/>
   <circle cx="${x}" cy="${y + 1}" r="9" fill="${BELL}"/>
@@ -461,6 +484,127 @@ const kettlebell: Record<string, Figure> = {
   },
 };
 
+// ---------------------------------------------------------------- gym (dumbbells)
+const dumbbell: Record<string, Figure> = {
+  'db-bench-press': {
+    props: ['floor', { bench: { x1: 40, x2: 140, y: 118 } }],
+    pose: {
+      head: [50, 104], shoulder: [68, 108], hip: [124, 110],
+      armNear: L([70, 87], [70, 66]), armFar: L([66, 87], [66, 66]),
+      legNear: L([150, 116], [158, 158]), legFar: L([146, 118], [152, 158]),
+    },
+    ghost: {
+      head: [50, 104], shoulder: [68, 108], hip: [124, 110],
+      armNear: L([84, 120], [78, 98]),
+      legNear: L([150, 116], [158, 158]),
+    },
+    bells: [{ c: [66, 64], far: true, db: true }, { c: [70, 64], db: true }],
+  },
+  'db-incline-press': {
+    props: ['floor', { bench: { x1: 90, x2: 140, y: 120, back: [50, 62] } }],
+    pose: {
+      head: [52, 48], shoulder: [64, 66], hip: [96, 112],
+      armNear: L([80, 48], [90, 28]), armFar: L([77, 49], [86, 29]),
+      legNear: L([136, 110], [146, 158]), legFar: L([132, 112], [140, 158]),
+    },
+    ghost: {
+      head: [52, 48], shoulder: [64, 66], hip: [96, 112],
+      armNear: L([70, 90], [82, 72]),
+      legNear: L([136, 110], [146, 158]),
+    },
+    bells: [{ c: [86, 27], far: true, db: true }, { c: [90, 26], db: true }],
+  },
+  'db-overhead-press': {
+    props: ['floor'],
+    pose: { ...STAND, armNear: L([134, 36], [132, 16]), armFar: L([131, 36], [129, 16]), ...LEGS },
+    ghost: { ...STAND, armNear: L([126, 78], [136, 60]), legNear: LEGS.legNear },
+    bells: [{ c: [129, 14], far: true, db: true }, { c: [132, 14], db: true }],
+  },
+  'db-squat': {
+    props: ['floor'],
+    pose: {
+      head: [132, 56], shoulder: [124, 74], hip: [104, 118],
+      armNear: L([122, 98], [120, 118]), armFar: L([119, 98], [116, 118]),
+      legNear: L([146, 122], [126, 158]), legFar: L([142, 124], [120, 158]),
+    },
+    ghost: { head: [121, 34], shoulder: [120, 54], hip: [118, 102], armNear: L([120, 80], [120, 104]), legNear: L([121, 130], [122, 158]) },
+    bells: [{ c: [116, 121], far: true, db: true }, { c: [120, 121], db: true }],
+  },
+  'pull-up': {
+    props: [{ bar: 18 }],
+    pose: {
+      head: [120, 30], shoulder: [120, 50], hip: [120, 98],
+      armNear: L([94, 42], [102, 18]), armFar: L([146, 42], [138, 18]),
+      legNear: L([114, 126], [106, 150]), legFar: L([126, 126], [118, 152]),
+    },
+    ghost: {
+      head: [120, 56], shoulder: [120, 76], hip: [120, 124],
+      armNear: L([106, 48], [102, 18]), armFar: L([134, 48], [138, 18]),
+      legNear: L([116, 150], [110, 172]),
+    },
+  },
+  'db-single-leg-deadlift': {
+    props: ['floor'],
+    pose: {
+      head: [166, 86], shoulder: [150, 92], hip: [110, 98],
+      armNear: L([151, 114], [149, 134]),
+      legNear: L([114, 128], [114, 158]), legFar: L([80, 96], [50, 94]),
+    },
+    ghost: { ...STAND, armNear: L([122, 80], [124, 102]), legNear: LEGS.legNear },
+    bells: [{ c: [149, 136], db: true }],
+  },
+  'db-curl': {
+    props: ['floor'],
+    pose: { ...STAND, armNear: L([122, 82], [142, 70]), armFar: L([119, 82], [138, 70]), ...LEGS },
+    ghost: { ...STAND, armNear: L([122, 80], [124, 104]), legNear: LEGS.legNear },
+    bells: [{ c: [138, 70], far: true, db: true }, { c: [142, 70], db: true }],
+  },
+  'db-calf-raise': {
+    props: ['floor'],
+    pose: {
+      head: [120, 26], shoulder: [120, 46], hip: [120, 94],
+      armNear: L([122, 72], [123, 96]), armFar: L([118, 72], [117, 96]),
+      legNear: L([122, 122], [126, 150]), legFar: L([118, 122], [120, 150]),
+    },
+    ghost: { ...STAND, armNear: L([122, 80], [123, 104]), legNear: LEGS.legNear },
+    bells: [{ c: [117, 98], far: true, db: true }, { c: [123, 98], db: true }],
+  },
+  'db-fly': {
+    props: ['floor', { bench: { x1: 40, x2: 140, y: 118 } }],
+    pose: {
+      head: [50, 104], shoulder: [68, 108], hip: [124, 110],
+      armNear: L([74, 86], [70, 66]),
+      legNear: L([150, 116], [158, 158]), legFar: L([146, 118], [152, 158]),
+    },
+    ghost: {
+      head: [50, 104], shoulder: [68, 108], hip: [124, 110],
+      armNear: L([88, 104], [106, 112]),
+      legNear: L([150, 116], [158, 158]),
+    },
+    bells: [{ c: [70, 64], db: true }],
+  },
+  'db-shrug': {
+    props: ['floor'],
+    pose: {
+      head: [120, 30], shoulder: [120, 48], hip: [120, 102],
+      armNear: L([104, 72], [96, 96]), armFar: L([136, 72], [144, 96]),
+      legNear: L([114, 130], [112, 158]), legFar: L([126, 130], [128, 158]),
+    },
+    ghost: {
+      ...STAND,
+      armNear: L([104, 78], [96, 102]), armFar: L([136, 78], [144, 102]),
+      legNear: L([114, 130], [112, 158]),
+    },
+    bells: [{ c: [92, 99], db: true }, { c: [148, 99], db: true }],
+  },
+  'db-curl-press': {
+    props: ['floor'],
+    pose: { ...STAND, armNear: L([134, 36], [132, 16]), armFar: L([131, 36], [129, 16]), ...LEGS },
+    ghost: { ...STAND, armNear: L([122, 82], [142, 70]), legNear: LEGS.legNear },
+    bells: [{ c: [129, 14], far: true, db: true }, { c: [132, 14], db: true }],
+  },
+};
+
 // ---------------------------------------------------------------- breaker panel diagrams
 // Schematic of the house panel (Square D Homeline): branch breakers on top, the water
 // heater's three double breakers, then the interlocked generator (2+4) and main breakers.
@@ -514,6 +658,10 @@ writeAll('seed/desk-break-mobility/assets', desk);
 const pick = (names: string[]) => Object.fromEntries(names.map((n) => [n, kettlebell[n]!]));
 writeAll('seed/kettlebell-full-body/assets', pick(['kb-goblet-squat', 'kb-swing', 'kb-row', 'kb-press', 'kb-lunge', 'kb-floor-press', 'kb-rdl', 'kb-carry']));
 writeAll('seed/kettlebell-arms-shoulders/assets', pick(['kb-halo', 'kb-curl', 'kb-lateral-raise', 'kb-press', 'kb-row']));
+const pickDb = (names: string[]) => Object.fromEntries(names.map((n) => [n, dumbbell[n]!]));
+writeAll('seed/gym-day-a/assets', pickDb(['db-bench-press', 'db-incline-press', 'db-overhead-press', 'db-squat']));
+writeAll('seed/gym-day-b/assets', pickDb(['pull-up', 'db-single-leg-deadlift', 'db-curl']));
+writeAll('seed/gym-day-c/assets', pickDb(['db-calf-raise', 'db-fly', 'db-shrug', 'db-curl-press']));
 writePanels('seed/switch-to-generator/assets', {
   'panel-main-off': { main: false, gen: false, wh: true, hi: 'main', say: 'OFF' },
   'panel-shed': { main: false, gen: false, wh: false, hi: 'wh', say: 'OFF' },

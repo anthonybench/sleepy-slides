@@ -1,0 +1,265 @@
+{
+  "id": "gym-day-a",
+  "title": "Gym Day A",
+  "description": "Flat bench 40 · incline bench 35 · overhead press 15 · squats 20. Four sets of 8, 90 s rest between sets.",
+  "cover": "db-bench-press.svg",
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 90,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": true,
+    "speak": true,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "db-bench-press-1",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Flat Bench Press",
+      "image": "db-bench-press.svg",
+      "cues": [
+        "Feet flat, shoulder blades pinched into the bench",
+        "Lower to the sides of your chest",
+        "Press up and slightly together"
+      ],
+      "sides": false,
+      "reps": "Set 1 of 4 · 8 reps · 40 lb"
+    },
+    {
+      "id": "db-bench-press-2",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Flat Bench Press",
+      "image": "db-bench-press.svg",
+      "cues": [
+        "Feet flat, shoulder blades pinched into the bench",
+        "Lower to the sides of your chest",
+        "Press up and slightly together"
+      ],
+      "sides": false,
+      "reps": "Set 2 of 4 · 8 reps · 40 lb"
+    },
+    {
+      "id": "db-bench-press-3",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Flat Bench Press",
+      "image": "db-bench-press.svg",
+      "cues": [
+        "Feet flat, shoulder blades pinched into the bench",
+        "Lower to the sides of your chest",
+        "Press up and slightly together"
+      ],
+      "sides": false,
+      "reps": "Set 3 of 4 · 8 reps · 40 lb"
+    },
+    {
+      "id": "db-bench-press-4",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Flat Bench Press",
+      "image": "db-bench-press.svg",
+      "cues": [
+        "Feet flat, shoulder blades pinched into the bench",
+        "Lower to the sides of your chest",
+        "Press up and slightly together"
+      ],
+      "sides": false,
+      "reps": "Set 4 of 4 · 8 reps · 40 lb"
+    },
+    {
+      "id": "db-incline-press-1",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Incline Bench Press",
+      "image": "db-incline-press.svg",
+      "cues": [
+        "Bench at about 30°",
+        "Lower to the upper chest, elbows at 45°",
+        "Press up over the collarbones"
+      ],
+      "sides": false,
+      "reps": "Set 1 of 4 · 8 reps · 35 lb"
+    },
+    {
+      "id": "db-incline-press-2",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Incline Bench Press",
+      "image": "db-incline-press.svg",
+      "cues": [
+        "Bench at about 30°",
+        "Lower to the upper chest, elbows at 45°",
+        "Press up over the collarbones"
+      ],
+      "sides": false,
+      "reps": "Set 2 of 4 · 8 reps · 35 lb"
+    },
+    {
+      "id": "db-incline-press-3",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Incline Bench Press",
+      "image": "db-incline-press.svg",
+      "cues": [
+        "Bench at about 30°",
+        "Lower to the upper chest, elbows at 45°",
+        "Press up over the collarbones"
+      ],
+      "sides": false,
+      "reps": "Set 3 of 4 · 8 reps · 35 lb"
+    },
+    {
+      "id": "db-incline-press-4",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Incline Bench Press",
+      "image": "db-incline-press.svg",
+      "cues": [
+        "Bench at about 30°",
+        "Lower to the upper chest, elbows at 45°",
+        "Press up over the collarbones"
+      ],
+      "sides": false,
+      "reps": "Set 4 of 4 · 8 reps · 35 lb"
+    },
+    {
+      "id": "db-overhead-press-1",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Overhead Dumbbell Press",
+      "image": "db-overhead-press.svg",
+      "cues": [
+        "Start at shoulder height, palms forward",
+        "Squeeze glutes and abs; don’t lean back",
+        "Press straight up, biceps by the ears"
+      ],
+      "sides": false,
+      "reps": "Set 1 of 4 · 8 reps · 15 lb"
+    },
+    {
+      "id": "db-overhead-press-2",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Overhead Dumbbell Press",
+      "image": "db-overhead-press.svg",
+      "cues": [
+        "Start at shoulder height, palms forward",
+        "Squeeze glutes and abs; don’t lean back",
+        "Press straight up, biceps by the ears"
+      ],
+      "sides": false,
+      "reps": "Set 2 of 4 · 8 reps · 15 lb"
+    },
+    {
+      "id": "db-overhead-press-3",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Overhead Dumbbell Press",
+      "image": "db-overhead-press.svg",
+      "cues": [
+        "Start at shoulder height, palms forward",
+        "Squeeze glutes and abs; don’t lean back",
+        "Press straight up, biceps by the ears"
+      ],
+      "sides": false,
+      "reps": "Set 3 of 4 · 8 reps · 15 lb"
+    },
+    {
+      "id": "db-overhead-press-4",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Overhead Dumbbell Press",
+      "image": "db-overhead-press.svg",
+      "cues": [
+        "Start at shoulder height, palms forward",
+        "Squeeze glutes and abs; don’t lean back",
+        "Press straight up, biceps by the ears"
+      ],
+      "sides": false,
+      "reps": "Set 4 of 4 · 8 reps · 15 lb"
+    },
+    {
+      "id": "db-squat-1",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Squats",
+      "image": "db-squat.svg",
+      "cues": [
+        "Weights at your sides or one held at your chest",
+        "Sit back and down, chest up",
+        "Thighs to parallel, knees track over toes"
+      ],
+      "sides": false,
+      "reps": "Set 1 of 4 · 8 reps · 20 lb"
+    },
+    {
+      "id": "db-squat-2",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Squats",
+      "image": "db-squat.svg",
+      "cues": [
+        "Weights at your sides or one held at your chest",
+        "Sit back and down, chest up",
+        "Thighs to parallel, knees track over toes"
+      ],
+      "sides": false,
+      "reps": "Set 2 of 4 · 8 reps · 20 lb"
+    },
+    {
+      "id": "db-squat-3",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Squats",
+      "image": "db-squat.svg",
+      "cues": [
+        "Weights at your sides or one held at your chest",
+        "Sit back and down, chest up",
+        "Thighs to parallel, knees track over toes"
+      ],
+      "sides": false,
+      "reps": "Set 3 of 4 · 8 reps · 20 lb"
+    },
+    {
+      "id": "db-squat-4",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Squats",
+      "image": "db-squat.svg",
+      "cues": [
+        "Weights at your sides or one held at your chest",
+        "Sit back and down, chest up",
+        "Thighs to parallel, knees track over toes"
+      ],
+      "sides": false,
+      "reps": "Set 4 of 4 · 8 reps · 20 lb"
+    }
+  ]
+}

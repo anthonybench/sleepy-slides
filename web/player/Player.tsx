@@ -167,6 +167,8 @@ function Player({ deck }: { deck: Deck }) {
 
   const [dismissed, setDismissed] = useState(false);
   const { totalSeconds, manualStops } = totals(deck);
+  // Sets you finish at your own pace make a countdown of the rest meaningless.
+  const untimedWork = steps.some((st) => st.kind === 'card' && st.card.layout === 'exercise' && st.duration === null);
   const step = e.step;
   const clock = { remaining: e.remaining, total: e.total, elapsed: e.elapsed };
   const progress = steps.length ? ((e.status === 'finished' ? steps.length : e.index) / steps.length) * 100 : 0;
@@ -286,7 +288,7 @@ function Player({ deck }: { deck: Deck }) {
         <div className="status">
           {cardPos !== null ? `Card ${cardPos}/${deck.cards.length}` : step?.kind === 'rest' ? step.label : ''}
           {s.rounds > 1 && step && ` · Round ${step.round}/${s.rounds}`}
-          {s.autoplay && !s.loop && totalSeconds > 0 && ` · ${formatClock(e.timeLeft())} left`}
+          {s.autoplay && !s.loop && !untimedWork && totalSeconds > 0 && ` · ${formatClock(e.timeLeft())} left`}
           {e.status === 'paused' && ' · Paused'}
           {e.status === 'running' && e.awaiting && currentCardStep && ' · Tap ▶▶ when ready'}
         </div>

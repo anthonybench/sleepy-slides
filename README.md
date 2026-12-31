@@ -85,7 +85,7 @@ Each example is added to the data folder once. Delete one and it stays deleted.
 
 | Exercise                                                        | Breathing and meditation                    | How-to                                   | Speech               |
 | --------------------------------------------------------------- | ------------------------------------------- | ---------------------------------------- | -------------------- |
-| 7-Minute Workout, Kettlebell Full Body, Kettlebell Arms & Shoulders | Box Breathing, 4-7-8, Coherent Breathing     | Switch to the Generator, Back to the Grid | Ignite Talk Template |
+| 7-Minute Workout, Gym Days A/B/C, Kettlebell Full Body, Kettlebell Arms & Shoulders | Box Breathing, 4-7-8, Coherent Breathing     | Switch to the Generator, Back to the Grid | Ignite Talk Template |
 | Quick Sciatica Stretch, Desk Break Mobility                     | Physiological Sigh, Body Scan, 5-4-3-2-1 Grounding | Oil changes and carburetor cleaning: Crosstrek, chipper, generator; Jump-Start a Car | |
 
 Breathing decks repeat on an even beat until you stop them: the "Get ready" plays once, then the

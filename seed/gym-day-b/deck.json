@@ -1,0 +1,209 @@
+{
+  "id": "gym-day-b",
+  "title": "Gym Day B",
+  "description": "Pull-ups · 1-leg deadlift 30 · curls 15. Four sets of 8, 90 s rest between sets.",
+  "cover": "pull-up.svg",
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 90,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": true,
+    "speak": true,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "pull-up-1",
+      "duration": null,
+      "notes": "Can’t get 8? Do what you can, then slow negatives: jump up, lower for 3–5 s.",
+      "layout": "exercise",
+      "title": "Pull-Ups",
+      "image": "pull-up.svg",
+      "cues": [
+        "Hands just wider than shoulders",
+        "Pull your chest toward the bar",
+        "Lower all the way, under control"
+      ],
+      "sides": false,
+      "reps": "Set 1 of 4 · 8 reps · bodyweight"
+    },
+    {
+      "id": "pull-up-2",
+      "duration": null,
+      "notes": "Can’t get 8? Do what you can, then slow negatives: jump up, lower for 3–5 s.",
+      "layout": "exercise",
+      "title": "Pull-Ups",
+      "image": "pull-up.svg",
+      "cues": [
+        "Hands just wider than shoulders",
+        "Pull your chest toward the bar",
+        "Lower all the way, under control"
+      ],
+      "sides": false,
+      "reps": "Set 2 of 4 · 8 reps · bodyweight"
+    },
+    {
+      "id": "pull-up-3",
+      "duration": null,
+      "notes": "Can’t get 8? Do what you can, then slow negatives: jump up, lower for 3–5 s.",
+      "layout": "exercise",
+      "title": "Pull-Ups",
+      "image": "pull-up.svg",
+      "cues": [
+        "Hands just wider than shoulders",
+        "Pull your chest toward the bar",
+        "Lower all the way, under control"
+      ],
+      "sides": false,
+      "reps": "Set 3 of 4 · 8 reps · bodyweight"
+    },
+    {
+      "id": "pull-up-4",
+      "duration": null,
+      "notes": "Can’t get 8? Do what you can, then slow negatives: jump up, lower for 3–5 s.",
+      "layout": "exercise",
+      "title": "Pull-Ups",
+      "image": "pull-up.svg",
+      "cues": [
+        "Hands just wider than shoulders",
+        "Pull your chest toward the bar",
+        "Lower all the way, under control"
+      ],
+      "sides": false,
+      "reps": "Set 4 of 4 · 8 reps · bodyweight"
+    },
+    {
+      "id": "db-single-leg-deadlift-1",
+      "duration": null,
+      "notes": "Touch a wall with the free hand if balance limits you.",
+      "layout": "exercise",
+      "title": "1-Leg Deadlift",
+      "image": "db-single-leg-deadlift.svg",
+      "cues": [
+        "Stand on one leg, soft knee",
+        "Hinge forward, free leg reaches back",
+        "Hips square to the floor, back flat",
+        "Alternate legs, or 8 per leg"
+      ],
+      "sides": false,
+      "reps": "Set 1 of 4 · 8 reps · 30 lb"
+    },
+    {
+      "id": "db-single-leg-deadlift-2",
+      "duration": null,
+      "notes": "Touch a wall with the free hand if balance limits you.",
+      "layout": "exercise",
+      "title": "1-Leg Deadlift",
+      "image": "db-single-leg-deadlift.svg",
+      "cues": [
+        "Stand on one leg, soft knee",
+        "Hinge forward, free leg reaches back",
+        "Hips square to the floor, back flat",
+        "Alternate legs, or 8 per leg"
+      ],
+      "sides": false,
+      "reps": "Set 2 of 4 · 8 reps · 30 lb"
+    },
+    {
+      "id": "db-single-leg-deadlift-3",
+      "duration": null,
+      "notes": "Touch a wall with the free hand if balance limits you.",
+      "layout": "exercise",
+      "title": "1-Leg Deadlift",
+      "image": "db-single-leg-deadlift.svg",
+      "cues": [
+        "Stand on one leg, soft knee",
+        "Hinge forward, free leg reaches back",
+        "Hips square to the floor, back flat",
+        "Alternate legs, or 8 per leg"
+      ],
+      "sides": false,
+      "reps": "Set 3 of 4 · 8 reps · 30 lb"
+    },
+    {
+      "id": "db-single-leg-deadlift-4",
+      "duration": null,
+      "notes": "Touch a wall with the free hand if balance limits you.",
+      "layout": "exercise",
+      "title": "1-Leg Deadlift",
+      "image": "db-single-leg-deadlift.svg",
+      "cues": [
+        "Stand on one leg, soft knee",
+        "Hinge forward, free leg reaches back",
+        "Hips square to the floor, back flat",
+        "Alternate legs, or 8 per leg"
+      ],
+      "sides": false,
+      "reps": "Set 4 of 4 · 8 reps · 30 lb"
+    },
+    {
+      "id": "db-curl-1",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Curl",
+      "image": "db-curl.svg",
+      "cues": [
+        "Elbows pinned at your sides",
+        "Curl up, palms up, no swinging",
+        "Lower slowly, all the way down"
+      ],
+      "sides": false,
+      "reps": "Set 1 of 4 · 8 reps · 15 lb"
+    },
+    {
+      "id": "db-curl-2",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Curl",
+      "image": "db-curl.svg",
+      "cues": [
+        "Elbows pinned at your sides",
+        "Curl up, palms up, no swinging",
+        "Lower slowly, all the way down"
+      ],
+      "sides": false,
+      "reps": "Set 2 of 4 · 8 reps · 15 lb"
+    },
+    {
+      "id": "db-curl-3",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Curl",
+      "image": "db-curl.svg",
+      "cues": [
+        "Elbows pinned at your sides",
+        "Curl up, palms up, no swinging",
+        "Lower slowly, all the way down"
+      ],
+      "sides": false,
+      "reps": "Set 3 of 4 · 8 reps · 15 lb"
+    },
+    {
+      "id": "db-curl-4",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Curl",
+      "image": "db-curl.svg",
+      "cues": [
+        "Elbows pinned at your sides",
+        "Curl up, palms up, no swinging",
+        "Lower slowly, all the way down"
+      ],
+      "sides": false,
+      "reps": "Set 4 of 4 · 8 reps · 15 lb"
+    }
+  ]
+}

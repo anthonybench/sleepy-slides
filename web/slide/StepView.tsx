@@ -127,6 +127,7 @@ export function StepView({ deckId, step, clock, showNotes = false }: { deckId: s
             {cardTitle(step.next)}
             {step.nextSide && <span className="muted"> · {sideLabel(step.nextSide)}</span>}
           </div>
+          {step.next.layout === 'exercise' && step.next.reps && <div className="next-reps">{step.next.reps}</div>}
         </div>
       </div>
     </div>

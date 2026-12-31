@@ -1,0 +1,265 @@
+{
+  "id": "gym-day-c",
+  "title": "Gym Day C",
+  "description": "Calf raises 15 · flys 10 · shrugs 25 · curl to overhead press 25. Four sets of 8, 90 s rest between sets.",
+  "cover": "db-shrug.svg",
+  "category": "exercise",
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "modifiedAt": "2026-12-27T00:00:00.000Z",
+  "settings": {
+    "autoplay": true,
+    "loop": false,
+    "transition": "slide",
+    "rounds": 1,
+    "restSeconds": 90,
+    "roundRestSeconds": 0,
+    "switchSeconds": 5,
+    "leadInSeconds": 0,
+    "defaultDuration": null,
+    "beeps": true,
+    "speak": true,
+    "showNotes": true
+  },
+  "cards": [
+    {
+      "id": "db-calf-raise-1",
+      "duration": null,
+      "notes": "Stand on a step edge for a deeper stretch.",
+      "layout": "exercise",
+      "title": "Calf Raises",
+      "image": "db-calf-raise.svg",
+      "cues": [
+        "Weights at your sides",
+        "Rise as high as you can onto the balls of your feet",
+        "Pause at the top, lower slowly"
+      ],
+      "sides": false,
+      "reps": "Set 1 of 4 · 8 reps · 15 lb"
+    },
+    {
+      "id": "db-calf-raise-2",
+      "duration": null,
+      "notes": "Stand on a step edge for a deeper stretch.",
+      "layout": "exercise",
+      "title": "Calf Raises",
+      "image": "db-calf-raise.svg",
+      "cues": [
+        "Weights at your sides",
+        "Rise as high as you can onto the balls of your feet",
+        "Pause at the top, lower slowly"
+      ],
+      "sides": false,
+      "reps": "Set 2 of 4 · 8 reps · 15 lb"
+    },
+    {
+      "id": "db-calf-raise-3",
+      "duration": null,
+      "notes": "Stand on a step edge for a deeper stretch.",
+      "layout": "exercise",
+      "title": "Calf Raises",
+      "image": "db-calf-raise.svg",
+      "cues": [
+        "Weights at your sides",
+        "Rise as high as you can onto the balls of your feet",
+        "Pause at the top, lower slowly"
+      ],
+      "sides": false,
+      "reps": "Set 3 of 4 · 8 reps · 15 lb"
+    },
+    {
+      "id": "db-calf-raise-4",
+      "duration": null,
+      "notes": "Stand on a step edge for a deeper stretch.",
+      "layout": "exercise",
+      "title": "Calf Raises",
+      "image": "db-calf-raise.svg",
+      "cues": [
+        "Weights at your sides",
+        "Rise as high as you can onto the balls of your feet",
+        "Pause at the top, lower slowly"
+      ],
+      "sides": false,
+      "reps": "Set 4 of 4 · 8 reps · 15 lb"
+    },
+    {
+      "id": "db-fly-1",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Flys",
+      "image": "db-fly.svg",
+      "cues": [
+        "Lie on the bench, weights over your chest",
+        "Slight bend in the elbows, open wide in an arc",
+        "Stop at a stretch, squeeze back together"
+      ],
+      "sides": false,
+      "reps": "Set 1 of 4 · 8 reps · 10 lb"
+    },
+    {
+      "id": "db-fly-2",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Flys",
+      "image": "db-fly.svg",
+      "cues": [
+        "Lie on the bench, weights over your chest",
+        "Slight bend in the elbows, open wide in an arc",
+        "Stop at a stretch, squeeze back together"
+      ],
+      "sides": false,
+      "reps": "Set 2 of 4 · 8 reps · 10 lb"
+    },
+    {
+      "id": "db-fly-3",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Flys",
+      "image": "db-fly.svg",
+      "cues": [
+        "Lie on the bench, weights over your chest",
+        "Slight bend in the elbows, open wide in an arc",
+        "Stop at a stretch, squeeze back together"
+      ],
+      "sides": false,
+      "reps": "Set 3 of 4 · 8 reps · 10 lb"
+    },
+    {
+      "id": "db-fly-4",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Flys",
+      "image": "db-fly.svg",
+      "cues": [
+        "Lie on the bench, weights over your chest",
+        "Slight bend in the elbows, open wide in an arc",
+        "Stop at a stretch, squeeze back together"
+      ],
+      "sides": false,
+      "reps": "Set 4 of 4 · 8 reps · 10 lb"
+    },
+    {
+      "id": "db-shrug-1",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Shrugs",
+      "image": "db-shrug.svg",
+      "cues": [
+        "Weights at your sides, arms long",
+        "Lift your shoulders straight up to your ears",
+        "Pause, then lower slowly; don’t roll them"
+      ],
+      "sides": false,
+      "reps": "Set 1 of 4 · 8 reps · 25 lb"
+    },
+    {
+      "id": "db-shrug-2",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Shrugs",
+      "image": "db-shrug.svg",
+      "cues": [
+        "Weights at your sides, arms long",
+        "Lift your shoulders straight up to your ears",
+        "Pause, then lower slowly; don’t roll them"
+      ],
+      "sides": false,
+      "reps": "Set 2 of 4 · 8 reps · 25 lb"
+    },
+    {
+      "id": "db-shrug-3",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Shrugs",
+      "image": "db-shrug.svg",
+      "cues": [
+        "Weights at your sides, arms long",
+        "Lift your shoulders straight up to your ears",
+        "Pause, then lower slowly; don’t roll them"
+      ],
+      "sides": false,
+      "reps": "Set 3 of 4 · 8 reps · 25 lb"
+    },
+    {
+      "id": "db-shrug-4",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Shrugs",
+      "image": "db-shrug.svg",
+      "cues": [
+        "Weights at your sides, arms long",
+        "Lift your shoulders straight up to your ears",
+        "Pause, then lower slowly; don’t roll them"
+      ],
+      "sides": false,
+      "reps": "Set 4 of 4 · 8 reps · 25 lb"
+    },
+    {
+      "id": "db-curl-press-1",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Curl to Overhead Press",
+      "image": "db-curl-press.svg",
+      "cues": [
+        "Curl the weights to your shoulders",
+        "Rotate palms forward and press overhead",
+        "Lower to the shoulders, then down to the sides"
+      ],
+      "sides": false,
+      "reps": "Set 1 of 4 · 8 reps · 25 lb"
+    },
+    {
+      "id": "db-curl-press-2",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Curl to Overhead Press",
+      "image": "db-curl-press.svg",
+      "cues": [
+        "Curl the weights to your shoulders",
+        "Rotate palms forward and press overhead",
+        "Lower to the shoulders, then down to the sides"
+      ],
+      "sides": false,
+      "reps": "Set 2 of 4 · 8 reps · 25 lb"
+    },
+    {
+      "id": "db-curl-press-3",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Curl to Overhead Press",
+      "image": "db-curl-press.svg",
+      "cues": [
+        "Curl the weights to your shoulders",
+        "Rotate palms forward and press overhead",
+        "Lower to the shoulders, then down to the sides"
+      ],
+      "sides": false,
+      "reps": "Set 3 of 4 · 8 reps · 25 lb"
+    },
+    {
+      "id": "db-curl-press-4",
+      "duration": null,
+      "notes": "",
+      "layout": "exercise",
+      "title": "Curl to Overhead Press",
+      "image": "db-curl-press.svg",
+      "cues": [
+        "Curl the weights to your shoulders",
+        "Rotate palms forward and press overhead",
+        "Lower to the shoulders, then down to the sides"
+      ],
+      "sides": false,
+      "reps": "Set 4 of 4 · 8 reps · 25 lb"
+    }
+  ]
+}
